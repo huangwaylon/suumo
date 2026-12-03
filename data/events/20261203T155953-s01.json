@@ -1,0 +1,7943 @@
+[
+ {
+  "area_code": "02202",
+  "id": "22302965",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41800000,
+   "price": 39800000
+  },
+  "pref": "aomori",
+  "seq": 677252,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "02201",
+  "id": "20159561",
+  "kind": "removed",
+  "payload": {
+   "price": 6400000
+  },
+  "pref": "aomori",
+  "seq": 677253,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "21597350",
+  "kind": "removed",
+  "payload": {
+   "price": 6400000
+  },
+  "pref": "aomori",
+  "seq": 677254,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "77863661",
+  "kind": "removed",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "aomori",
+  "seq": 677255,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "75872336",
+  "kind": "removed",
+  "payload": {
+   "price": 34500000
+  },
+  "pref": "aomori",
+  "seq": 677256,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02202",
+  "id": "22323017",
+  "kind": "new",
+  "payload": {
+   "price": 38900000
+  },
+  "pref": "aomori",
+  "seq": 677257,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "21677976",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22500000,
+   "price": 21000000
+  },
+  "pref": "aomori",
+  "seq": 677258,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "22319250",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "aomori",
+  "seq": 677259,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "20078195",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "aomori",
+  "seq": 677260,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "21521570",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "aomori",
+  "seq": 677261,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "21442277",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "aomori",
+  "seq": 677262,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02206",
+  "id": "22323443",
+  "kind": "new",
+  "payload": {
+   "price": 21000000
+  },
+  "pref": "aomori",
+  "seq": 677263,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02400",
+  "id": "22320044",
+  "kind": "new",
+  "payload": {
+   "price": 19500000
+  },
+  "pref": "aomori",
+  "seq": 677264,
+  "type": "new_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "22284915",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21000000,
+   "price": 23500000
+  },
+  "pref": "aomori",
+  "seq": 677265,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "20965461",
+  "kind": "removed",
+  "payload": {
+   "price": 10800000
+  },
+  "pref": "aomori",
+  "seq": 677266,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "78957143",
+  "kind": "removed",
+  "payload": {
+   "price": 12800000
+  },
+  "pref": "aomori",
+  "seq": 677267,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "22259159",
+  "kind": "removed",
+  "payload": {
+   "price": 7500000
+  },
+  "pref": "aomori",
+  "seq": 677268,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02202",
+  "id": "22322550",
+  "kind": "new",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "aomori",
+  "seq": 677269,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02202",
+  "id": "21464071",
+  "kind": "removed",
+  "payload": {
+   "price": 4980000
+  },
+  "pref": "aomori",
+  "seq": 677270,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "22322551",
+  "kind": "new",
+  "payload": {
+   "price": 20000000
+  },
+  "pref": "aomori",
+  "seq": 677271,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "20829247",
+  "kind": "removed",
+  "payload": {
+   "price": 10990000
+  },
+  "pref": "aomori",
+  "seq": 677272,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02203",
+  "id": "21056469",
+  "kind": "removed",
+  "payload": {
+   "price": 13990000
+  },
+  "pref": "aomori",
+  "seq": 677273,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02320",
+  "id": "21743723",
+  "kind": "relisted",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "aomori",
+  "seq": 677274,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02400",
+  "id": "22023145",
+  "kind": "removed",
+  "payload": {
+   "price": 11990000
+  },
+  "pref": "aomori",
+  "seq": 677275,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02440",
+  "id": "78741610",
+  "kind": "removed",
+  "payload": {
+   "price": 2400000
+  },
+  "pref": "aomori",
+  "seq": 677276,
+  "type": "used_house"
+ },
+ {
+  "area_code": "02201",
+  "id": "79200906",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 9000000,
+   "price": 4500000
+  },
+  "pref": "aomori",
+  "seq": 677277,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "21603551",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 5400000,
+   "price": 4800000
+  },
+  "pref": "aomori",
+  "seq": 677278,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "70963604",
+  "kind": "new",
+  "payload": {
+   "price": 7800000
+  },
+  "pref": "aomori",
+  "seq": 677279,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "20159561",
+  "kind": "removed",
+  "payload": {
+   "price": 6400000
+  },
+  "pref": "aomori",
+  "seq": 677280,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "21597350",
+  "kind": "removed",
+  "payload": {
+   "price": 6400000
+  },
+  "pref": "aomori",
+  "seq": 677281,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "20820582",
+  "kind": "removed",
+  "payload": {
+   "price": 9000000
+  },
+  "pref": "aomori",
+  "seq": 677282,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "20906959",
+  "kind": "removed",
+  "payload": {
+   "price": 11500000
+  },
+  "pref": "aomori",
+  "seq": 677283,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "77863661",
+  "kind": "removed",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "aomori",
+  "seq": 677284,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "21940449",
+  "kind": "removed",
+  "payload": {
+   "price": 4000000
+  },
+  "pref": "aomori",
+  "seq": 677285,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "21205927",
+  "kind": "removed",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "aomori",
+  "seq": 677286,
+  "type": "land"
+ },
+ {
+  "area_code": "02201",
+  "id": "72668097",
+  "kind": "removed",
+  "payload": {
+   "price": 4700000
+  },
+  "pref": "aomori",
+  "seq": 677287,
+  "type": "land"
+ },
+ {
+  "area_code": "02202",
+  "id": "22322618",
+  "kind": "new",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "aomori",
+  "seq": 677288,
+  "type": "land"
+ },
+ {
+  "area_code": "02202",
+  "id": "22318025",
+  "kind": "new",
+  "payload": {
+   "price": 9570000
+  },
+  "pref": "aomori",
+  "seq": 677289,
+  "type": "land"
+ },
+ {
+  "area_code": "02202",
+  "id": "21347195",
+  "kind": "removed",
+  "payload": {
+   "price": 3000000
+  },
+  "pref": "aomori",
+  "seq": 677290,
+  "type": "land"
+ },
+ {
+  "area_code": "02203",
+  "id": "22152830",
+  "kind": "removed",
+  "payload": {
+   "price": 11500000
+  },
+  "pref": "aomori",
+  "seq": 677291,
+  "type": "land"
+ },
+ {
+  "area_code": "02205",
+  "id": "22288413",
+  "kind": "new",
+  "payload": {
+   "price": 7960000
+  },
+  "pref": "aomori",
+  "seq": 677292,
+  "type": "land"
+ },
+ {
+  "area_code": "34101",
+  "id": "22313022",
+  "kind": "new",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "hiroshima",
+  "seq": 677293,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22301832",
+  "kind": "new",
+  "payload": {
+   "price": 30900000
+  },
+  "pref": "hiroshima",
+  "seq": 677294,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21210677",
+  "kind": "new",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hiroshima",
+  "seq": 677295,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21902574",
+  "kind": "new",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677296,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22162066",
+  "kind": "new",
+  "payload": {
+   "price": 42900000
+  },
+  "pref": "hiroshima",
+  "seq": 677297,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21702016",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677298,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637574",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677299,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637530",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677300,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "20418055",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677301,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637617",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677302,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637395",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677303,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21913263",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677304,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637489",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677305,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637713",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677306,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637777",
+  "kind": "removed",
+  "payload": {
+   "price": 23990000
+  },
+  "pref": "hiroshima",
+  "seq": 677307,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21637417",
+  "kind": "removed",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "hiroshima",
+  "seq": 677308,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21718800",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "hiroshima",
+  "seq": 677309,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "77860729",
+  "kind": "removed",
+  "payload": {
+   "price": 3400000
+  },
+  "pref": "hiroshima",
+  "seq": 677310,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "20160369",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677311,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21877545",
+  "kind": "removed",
+  "payload": {
+   "price": 31500000
+  },
+  "pref": "hiroshima",
+  "seq": 677312,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "78635353",
+  "kind": "removed",
+  "payload": {
+   "price": 64800000
+  },
+  "pref": "hiroshima",
+  "seq": 677313,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21789030",
+  "kind": "removed",
+  "payload": {
+   "price": 71500000
+  },
+  "pref": "hiroshima",
+  "seq": 677314,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22054810",
+  "kind": "removed",
+  "payload": {
+   "price": 19000000
+  },
+  "pref": "hiroshima",
+  "seq": 677315,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "20960929",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677316,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21996836",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677317,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21911048",
+  "kind": "removed",
+  "payload": {
+   "price": 13000000
+  },
+  "pref": "hiroshima",
+  "seq": 677318,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22104996",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677319,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22106335",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677320,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22131144",
+  "kind": "removed",
+  "payload": {
+   "price": 26990000
+  },
+  "pref": "hiroshima",
+  "seq": 677321,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22163986",
+  "kind": "removed",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677322,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22192979",
+  "kind": "removed",
+  "payload": {
+   "price": 18990000
+  },
+  "pref": "hiroshima",
+  "seq": 677323,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22192978",
+  "kind": "removed",
+  "payload": {
+   "price": 18990000
+  },
+  "pref": "hiroshima",
+  "seq": 677324,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22193035",
+  "kind": "removed",
+  "payload": {
+   "price": 21970000
+  },
+  "pref": "hiroshima",
+  "seq": 677325,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22192996",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677326,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22193000",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677327,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22193011",
+  "kind": "removed",
+  "payload": {
+   "price": 31500000
+  },
+  "pref": "hiroshima",
+  "seq": 677328,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "20688655",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677329,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "78610734",
+  "kind": "removed",
+  "payload": {
+   "price": 26500000
+  },
+  "pref": "hiroshima",
+  "seq": 677330,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21586253",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677331,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21729599",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "hiroshima",
+  "seq": 677332,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "21838609",
+  "kind": "removed",
+  "payload": {
+   "price": 14200000
+  },
+  "pref": "hiroshima",
+  "seq": 677333,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22041499",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 15980000,
+   "price": 15800000
+  },
+  "pref": "hiroshima",
+  "seq": 677334,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "20102032",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 6480000,
+   "price": 5980000
+  },
+  "pref": "hiroshima",
+  "seq": 677335,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22213622",
+  "kind": "new",
+  "payload": {
+   "price": 11970000
+  },
+  "pref": "hiroshima",
+  "seq": 677336,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22311528",
+  "kind": "new",
+  "payload": {
+   "price": 15900000
+  },
+  "pref": "hiroshima",
+  "seq": 677337,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22242898",
+  "kind": "new",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "hiroshima",
+  "seq": 677338,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21638389",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677339,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21894966",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677340,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "74653741",
+  "kind": "removed",
+  "payload": {
+   "price": 10800000
+  },
+  "pref": "hiroshima",
+  "seq": 677341,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21636871",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677342,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "20674067",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677343,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21511879",
+  "kind": "removed",
+  "payload": {
+   "price": 15990000
+  },
+  "pref": "hiroshima",
+  "seq": 677344,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21511681",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677345,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21823025",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677346,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21166902",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677347,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21510380",
+  "kind": "removed",
+  "payload": {
+   "price": 10900000
+  },
+  "pref": "hiroshima",
+  "seq": 677348,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21578206",
+  "kind": "removed",
+  "payload": {
+   "price": 11500000
+  },
+  "pref": "hiroshima",
+  "seq": 677349,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21579377",
+  "kind": "removed",
+  "payload": {
+   "price": 18000000
+  },
+  "pref": "hiroshima",
+  "seq": 677350,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "75522655",
+  "kind": "removed",
+  "payload": {
+   "price": 18800000
+  },
+  "pref": "hiroshima",
+  "seq": 677351,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21956543",
+  "kind": "removed",
+  "payload": {
+   "price": 63990000
+  },
+  "pref": "hiroshima",
+  "seq": 677352,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21912368",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677353,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21617494",
+  "kind": "removed",
+  "payload": {
+   "price": 52800000
+  },
+  "pref": "hiroshima",
+  "seq": 677354,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22164048",
+  "kind": "removed",
+  "payload": {
+   "price": 10500000
+  },
+  "pref": "hiroshima",
+  "seq": 677355,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "22171971",
+  "kind": "removed",
+  "payload": {
+   "price": 63990000
+  },
+  "pref": "hiroshima",
+  "seq": 677356,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21601978",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677357,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21838604",
+  "kind": "removed",
+  "payload": {
+   "price": 7800000
+  },
+  "pref": "hiroshima",
+  "seq": 677358,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34102",
+  "id": "21838607",
+  "kind": "removed",
+  "payload": {
+   "price": 14900000
+  },
+  "pref": "hiroshima",
+  "seq": 677359,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22312450",
+  "kind": "new",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677360,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22232392",
+  "kind": "new",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "hiroshima",
+  "seq": 677361,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21919241",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31900000,
+   "price": 30900000
+  },
+  "pref": "hiroshima",
+  "seq": 677362,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22075360",
+  "kind": "new",
+  "payload": {
+   "price": 33300000
+  },
+  "pref": "hiroshima",
+  "seq": 677363,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22225794",
+  "kind": "new",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "hiroshima",
+  "seq": 677364,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21306590",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 41900000,
+   "price": 40900000
+  },
+  "pref": "hiroshima",
+  "seq": 677365,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21645782",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677366,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21672075",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677367,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21772798",
+  "kind": "removed",
+  "payload": {
+   "price": 30900000
+  },
+  "pref": "hiroshima",
+  "seq": 677368,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21637376",
+  "kind": "removed",
+  "payload": {
+   "price": 16990000
+  },
+  "pref": "hiroshima",
+  "seq": 677369,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21776205",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677370,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21637390",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677371,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21895836",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677372,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21851102",
+  "kind": "removed",
+  "payload": {
+   "price": 26980000
+  },
+  "pref": "hiroshima",
+  "seq": 677373,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21637354",
+  "kind": "removed",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "hiroshima",
+  "seq": 677374,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21742229",
+  "kind": "removed",
+  "payload": {
+   "price": 40900000
+  },
+  "pref": "hiroshima",
+  "seq": 677375,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21666127",
+  "kind": "removed",
+  "payload": {
+   "price": 12980000
+  },
+  "pref": "hiroshima",
+  "seq": 677376,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "70952030",
+  "kind": "removed",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "hiroshima",
+  "seq": 677377,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21752981",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677378,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21717857",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677379,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21214526",
+  "kind": "removed",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 677380,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21685371",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677381,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22056172",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677382,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22084228",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677383,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "22062787",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677384,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "20887973",
+  "kind": "removed",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "hiroshima",
+  "seq": 677385,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21445333",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677386,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21109786",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677387,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21167129",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677388,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34103",
+  "id": "21642627",
+  "kind": "removed",
+  "payload": {
+   "price": 40900000
+  },
+  "pref": "hiroshima",
+  "seq": 677389,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22321589",
+  "kind": "new",
+  "payload": {
+   "price": 7200000
+  },
+  "pref": "hiroshima",
+  "seq": 677390,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22319788",
+  "kind": "new",
+  "payload": {
+   "price": 26990000
+  },
+  "pref": "hiroshima",
+  "seq": 677391,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22020514",
+  "kind": "new",
+  "payload": {
+   "price": 38200000
+  },
+  "pref": "hiroshima",
+  "seq": 677392,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "20140821",
+  "kind": "new",
+  "payload": {
+   "price": 5800000
+  },
+  "pref": "hiroshima",
+  "seq": 677393,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21140359",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18900000,
+   "price": 17900000
+  },
+  "pref": "hiroshima",
+  "seq": 677394,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22319386",
+  "kind": "new",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677395,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22319742",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677396,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22321590",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "hiroshima",
+  "seq": 677397,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21680146",
+  "kind": "removed",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 677398,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "20831130",
+  "kind": "removed",
+  "payload": {
+   "price": 16990000
+  },
+  "pref": "hiroshima",
+  "seq": 677399,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637835",
+  "kind": "removed",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hiroshima",
+  "seq": 677400,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21638046",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677401,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637890",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677402,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21846528",
+  "kind": "removed",
+  "payload": {
+   "price": 20990000
+  },
+  "pref": "hiroshima",
+  "seq": 677403,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637791",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677404,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637906",
+  "kind": "removed",
+  "payload": {
+   "price": 22990000
+  },
+  "pref": "hiroshima",
+  "seq": 677405,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637921",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677406,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637454",
+  "kind": "removed",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "hiroshima",
+  "seq": 677407,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21637935",
+  "kind": "removed",
+  "payload": {
+   "price": 26990000
+  },
+  "pref": "hiroshima",
+  "seq": 677408,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22035504",
+  "kind": "removed",
+  "payload": {
+   "price": 21850000
+  },
+  "pref": "hiroshima",
+  "seq": 677409,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22044877",
+  "kind": "removed",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "hiroshima",
+  "seq": 677410,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22020401",
+  "kind": "removed",
+  "payload": {
+   "price": 15900000
+  },
+  "pref": "hiroshima",
+  "seq": 677411,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193036",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677412,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193001",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677413,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193031",
+  "kind": "removed",
+  "payload": {
+   "price": 26880000
+  },
+  "pref": "hiroshima",
+  "seq": 677414,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21363422",
+  "kind": "removed",
+  "payload": {
+   "price": 22400000
+  },
+  "pref": "hiroshima",
+  "seq": 677415,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "22224509",
+  "kind": "removed",
+  "payload": {
+   "price": 38000000
+  },
+  "pref": "hiroshima",
+  "seq": 677416,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21111472",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677417,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "77848597",
+  "kind": "removed",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hiroshima",
+  "seq": 677418,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "21165773",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677419,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22319689",
+  "kind": "new",
+  "payload": {
+   "price": 18500000
+  },
+  "pref": "hiroshima",
+  "seq": 677420,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22279398",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677421,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22313898",
+  "kind": "new",
+  "payload": {
+   "price": 31900000
+  },
+  "pref": "hiroshima",
+  "seq": 677422,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21113251",
+  "kind": "new",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677423,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22322168",
+  "kind": "new",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "hiroshima",
+  "seq": 677424,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22306586",
+  "kind": "new",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677425,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22168146",
+  "kind": "new",
+  "payload": {
+   "price": 39990000
+  },
+  "pref": "hiroshima",
+  "seq": 677426,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21637234",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hiroshima",
+  "seq": 677427,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21433115",
+  "kind": "removed",
+  "payload": {
+   "price": 12540000
+  },
+  "pref": "hiroshima",
+  "seq": 677428,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21637275",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677429,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21690960",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677430,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21790160",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677431,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21637256",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677432,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "20588945",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677433,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21641931",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hiroshima",
+  "seq": 677434,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21245773",
+  "kind": "removed",
+  "payload": {
+   "price": 12540000
+  },
+  "pref": "hiroshima",
+  "seq": 677435,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "20595755",
+  "kind": "removed",
+  "payload": {
+   "price": 16900000
+  },
+  "pref": "hiroshima",
+  "seq": 677436,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "74794554",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677437,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21596242",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677438,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21914021",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677439,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "22125792",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677440,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21490380",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677441,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "78694183",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677442,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34105",
+  "id": "21600698",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hiroshima",
+  "seq": 677443,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "22277581",
+  "kind": "new",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677444,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21709518",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677445,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21642465",
+  "kind": "removed",
+  "payload": {
+   "price": 21990000
+  },
+  "pref": "hiroshima",
+  "seq": 677446,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21432571",
+  "kind": "removed",
+  "payload": {
+   "price": 23500000
+  },
+  "pref": "hiroshima",
+  "seq": 677447,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21636830",
+  "kind": "removed",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677448,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21511351",
+  "kind": "removed",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677449,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21901778",
+  "kind": "removed",
+  "payload": {
+   "price": 11900000
+  },
+  "pref": "hiroshima",
+  "seq": 677450,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21043442",
+  "kind": "removed",
+  "payload": {
+   "price": 17400000
+  },
+  "pref": "hiroshima",
+  "seq": 677451,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34106",
+  "id": "21200794",
+  "kind": "removed",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677452,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34107",
+  "id": "22323386",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677453,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34107",
+  "id": "21637082",
+  "kind": "removed",
+  "payload": {
+   "price": 25990000
+  },
+  "pref": "hiroshima",
+  "seq": 677454,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34107",
+  "id": "21739827",
+  "kind": "removed",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677455,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34107",
+  "id": "21938213",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677456,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "22323986",
+  "kind": "new",
+  "payload": {
+   "price": 15900000
+  },
+  "pref": "hiroshima",
+  "seq": 677457,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "22322994",
+  "kind": "new",
+  "payload": {
+   "price": 15900000
+  },
+  "pref": "hiroshima",
+  "seq": 677458,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "22319674",
+  "kind": "new",
+  "payload": {
+   "price": 22220000
+  },
+  "pref": "hiroshima",
+  "seq": 677459,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "22308075",
+  "kind": "new",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677460,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "22322672",
+  "kind": "new",
+  "payload": {
+   "price": 27900000
+  },
+  "pref": "hiroshima",
+  "seq": 677461,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21638063",
+  "kind": "removed",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677462,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21638106",
+  "kind": "removed",
+  "payload": {
+   "price": 20900000
+  },
+  "pref": "hiroshima",
+  "seq": 677463,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21119557",
+  "kind": "removed",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "hiroshima",
+  "seq": 677464,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21638115",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677465,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21638090",
+  "kind": "removed",
+  "payload": {
+   "price": 23990000
+  },
+  "pref": "hiroshima",
+  "seq": 677466,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21753225",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677467,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21743335",
+  "kind": "removed",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677468,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21882874",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677469,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21636817",
+  "kind": "removed",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "hiroshima",
+  "seq": 677470,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21571045",
+  "kind": "removed",
+  "payload": {
+   "price": 15900000
+  },
+  "pref": "hiroshima",
+  "seq": 677471,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21044926",
+  "kind": "removed",
+  "payload": {
+   "price": 22220000
+  },
+  "pref": "hiroshima",
+  "seq": 677472,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21320746",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677473,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21148930",
+  "kind": "removed",
+  "payload": {
+   "price": 18900000
+  },
+  "pref": "hiroshima",
+  "seq": 677474,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34108",
+  "id": "21619977",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677475,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34202",
+  "id": "21552294",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 13910000,
+   "price": 12930000
+  },
+  "pref": "hiroshima",
+  "seq": 677476,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34202",
+  "id": "22320543",
+  "kind": "new",
+  "payload": {
+   "price": 16990000
+  },
+  "pref": "hiroshima",
+  "seq": 677477,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34202",
+  "id": "22321875",
+  "kind": "new",
+  "payload": {
+   "price": 21500000
+  },
+  "pref": "hiroshima",
+  "seq": 677478,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34202",
+  "id": "21732425",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677479,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34202",
+  "id": "22177416",
+  "kind": "removed",
+  "payload": {
+   "price": 11990000
+  },
+  "pref": "hiroshima",
+  "seq": 677480,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "20641920",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12900000,
+   "price": 11800000
+  },
+  "pref": "hiroshima",
+  "seq": 677481,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "22323767",
+  "kind": "new",
+  "payload": {
+   "price": 12800000
+  },
+  "pref": "hiroshima",
+  "seq": 677482,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "20688997",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 16200000,
+   "price": 14600000
+  },
+  "pref": "hiroshima",
+  "seq": 677483,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "20730389",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 16200000,
+   "price": 14600000
+  },
+  "pref": "hiroshima",
+  "seq": 677484,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "22322779",
+  "kind": "new",
+  "payload": {
+   "price": 19900000
+  },
+  "pref": "hiroshima",
+  "seq": 677485,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "22319230",
+  "kind": "new",
+  "payload": {
+   "price": 23900000
+  },
+  "pref": "hiroshima",
+  "seq": 677486,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34213",
+  "id": "21791442",
+  "kind": "removed",
+  "payload": {
+   "price": 22990000
+  },
+  "pref": "hiroshima",
+  "seq": 677487,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "22313401",
+  "kind": "new",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 677488,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "21921184",
+  "kind": "removed",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 677489,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "21827248",
+  "kind": "removed",
+  "payload": {
+   "price": 24500000
+  },
+  "pref": "hiroshima",
+  "seq": 677490,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "21759996",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677491,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "21771736",
+  "kind": "removed",
+  "payload": {
+   "price": 25900000
+  },
+  "pref": "hiroshima",
+  "seq": 677492,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "20982729",
+  "kind": "removed",
+  "payload": {
+   "price": 13600000
+  },
+  "pref": "hiroshima",
+  "seq": 677493,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "21868077",
+  "kind": "removed",
+  "payload": {
+   "price": 21900000
+  },
+  "pref": "hiroshima",
+  "seq": 677494,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "34101",
+  "id": "22319738",
+  "kind": "new",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677495,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "22318071",
+  "kind": "new",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hiroshima",
+  "seq": 677496,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "20966509",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677497,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "22170187",
+  "kind": "removed",
+  "payload": {
+   "price": 39000000
+  },
+  "pref": "hiroshima",
+  "seq": 677498,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "22192981",
+  "kind": "removed",
+  "payload": {
+   "price": 39000000
+  },
+  "pref": "hiroshima",
+  "seq": 677499,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "22193026",
+  "kind": "removed",
+  "payload": {
+   "price": 39900000
+  },
+  "pref": "hiroshima",
+  "seq": 677500,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22319703",
+  "kind": "new",
+  "payload": {
+   "price": 53800000
+  },
+  "pref": "hiroshima",
+  "seq": 677501,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21868052",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677502,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "20870674",
+  "kind": "removed",
+  "payload": {
+   "price": 19980000
+  },
+  "pref": "hiroshima",
+  "seq": 677503,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78020779",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677504,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78027445",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677505,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78020442",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677506,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "20713117",
+  "kind": "removed",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "hiroshima",
+  "seq": 677507,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78707087",
+  "kind": "removed",
+  "payload": {
+   "price": 33400000
+  },
+  "pref": "hiroshima",
+  "seq": 677508,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78707570",
+  "kind": "removed",
+  "payload": {
+   "price": 33400000
+  },
+  "pref": "hiroshima",
+  "seq": 677509,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "78706508",
+  "kind": "removed",
+  "payload": {
+   "price": 33400000
+  },
+  "pref": "hiroshima",
+  "seq": 677510,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21028056",
+  "kind": "removed",
+  "payload": {
+   "price": 53800000
+  },
+  "pref": "hiroshima",
+  "seq": 677511,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21911517",
+  "kind": "removed",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "hiroshima",
+  "seq": 677512,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21911274",
+  "kind": "removed",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "hiroshima",
+  "seq": 677513,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22165376",
+  "kind": "removed",
+  "payload": {
+   "price": 28970000
+  },
+  "pref": "hiroshima",
+  "seq": 677514,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22163737",
+  "kind": "removed",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "hiroshima",
+  "seq": 677515,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22193046",
+  "kind": "removed",
+  "payload": {
+   "price": 41500000
+  },
+  "pref": "hiroshima",
+  "seq": 677516,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22192990",
+  "kind": "removed",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "hiroshima",
+  "seq": 677517,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22192972",
+  "kind": "removed",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "hiroshima",
+  "seq": 677518,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22193045",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677519,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "20472517",
+  "kind": "removed",
+  "payload": {
+   "price": 38600000
+  },
+  "pref": "hiroshima",
+  "seq": 677520,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "20485236",
+  "kind": "removed",
+  "payload": {
+   "price": 38600000
+  },
+  "pref": "hiroshima",
+  "seq": 677521,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22091055",
+  "kind": "removed",
+  "payload": {
+   "price": 47800000
+  },
+  "pref": "hiroshima",
+  "seq": 677522,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "21968367",
+  "kind": "removed",
+  "payload": {
+   "price": 47800000
+  },
+  "pref": "hiroshima",
+  "seq": 677523,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193003",
+  "kind": "removed",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "hiroshima",
+  "seq": 677524,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193015",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677525,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193019",
+  "kind": "removed",
+  "payload": {
+   "price": 45800000
+  },
+  "pref": "hiroshima",
+  "seq": 677526,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193021",
+  "kind": "removed",
+  "payload": {
+   "price": 46800000
+  },
+  "pref": "hiroshima",
+  "seq": 677527,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "21488083",
+  "kind": "removed",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "hiroshima",
+  "seq": 677528,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "21488293",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677529,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "21055898",
+  "kind": "relisted",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "hiroshima",
+  "seq": 677530,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22308278",
+  "kind": "new",
+  "payload": {
+   "price": 63000000
+  },
+  "pref": "hiroshima",
+  "seq": 677531,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "79131621",
+  "kind": "removed",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "hiroshima",
+  "seq": 677532,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "77300664",
+  "kind": "removed",
+  "payload": {
+   "price": 45880000
+  },
+  "pref": "hiroshima",
+  "seq": 677533,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "21039502",
+  "kind": "removed",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "hiroshima",
+  "seq": 677534,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193038",
+  "kind": "removed",
+  "payload": {
+   "price": 29960000
+  },
+  "pref": "hiroshima",
+  "seq": 677535,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22192985",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "hiroshima",
+  "seq": 677536,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193017",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677537,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193010",
+  "kind": "removed",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "hiroshima",
+  "seq": 677538,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22193023",
+  "kind": "removed",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "hiroshima",
+  "seq": 677539,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "79144682",
+  "kind": "removed",
+  "payload": {
+   "price": 40430000
+  },
+  "pref": "hiroshima",
+  "seq": 677540,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22014090",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "hiroshima",
+  "seq": 677541,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "21650381",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677542,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22319760",
+  "kind": "new",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677543,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22075641",
+  "kind": "new",
+  "payload": {
+   "price": 43900000
+  },
+  "pref": "hiroshima",
+  "seq": 677544,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22314839",
+  "kind": "new",
+  "payload": {
+   "price": 15400000
+  },
+  "pref": "hiroshima",
+  "seq": 677545,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78446312",
+  "kind": "removed",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "hiroshima",
+  "seq": 677546,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20664427",
+  "kind": "removed",
+  "payload": {
+   "price": 23950000
+  },
+  "pref": "hiroshima",
+  "seq": 677547,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "77390967",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677548,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21319139",
+  "kind": "removed",
+  "payload": {
+   "price": 36200000
+  },
+  "pref": "hiroshima",
+  "seq": 677549,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21334078",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "hiroshima",
+  "seq": 677550,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21514821",
+  "kind": "removed",
+  "payload": {
+   "price": 26980000
+  },
+  "pref": "hiroshima",
+  "seq": 677551,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21514693",
+  "kind": "removed",
+  "payload": {
+   "price": 31980000
+  },
+  "pref": "hiroshima",
+  "seq": 677552,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "77058014",
+  "kind": "removed",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677553,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20393773",
+  "kind": "removed",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677554,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "76758469",
+  "kind": "removed",
+  "payload": {
+   "price": 38800000
+  },
+  "pref": "hiroshima",
+  "seq": 677555,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78816719",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677556,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20595440",
+  "kind": "removed",
+  "payload": {
+   "price": 42800000
+  },
+  "pref": "hiroshima",
+  "seq": 677557,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78221862",
+  "kind": "removed",
+  "payload": {
+   "price": 45200000
+  },
+  "pref": "hiroshima",
+  "seq": 677558,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21911901",
+  "kind": "removed",
+  "payload": {
+   "price": 32970000
+  },
+  "pref": "hiroshima",
+  "seq": 677559,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22049819",
+  "kind": "removed",
+  "payload": {
+   "price": 42900000
+  },
+  "pref": "hiroshima",
+  "seq": 677560,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193051",
+  "kind": "removed",
+  "payload": {
+   "price": 32970000
+  },
+  "pref": "hiroshima",
+  "seq": 677561,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193050",
+  "kind": "removed",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "hiroshima",
+  "seq": 677562,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22192999",
+  "kind": "removed",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677563,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21984425",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677564,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22128129",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677565,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193049",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677566,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22199537",
+  "kind": "relisted",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677567,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319280",
+  "kind": "new",
+  "payload": {
+   "price": 34500000
+  },
+  "pref": "hiroshima",
+  "seq": 677568,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319249",
+  "kind": "new",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hiroshima",
+  "seq": 677569,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22318913",
+  "kind": "new",
+  "payload": {
+   "price": 40900000
+  },
+  "pref": "hiroshima",
+  "seq": 677570,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319295",
+  "kind": "new",
+  "payload": {
+   "price": 34700000
+  },
+  "pref": "hiroshima",
+  "seq": 677571,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319866",
+  "kind": "new",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "hiroshima",
+  "seq": 677572,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319228",
+  "kind": "new",
+  "payload": {
+   "price": 41900000
+  },
+  "pref": "hiroshima",
+  "seq": 677573,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20516337",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hiroshima",
+  "seq": 677574,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21908048",
+  "kind": "removed",
+  "payload": {
+   "price": 23300000
+  },
+  "pref": "hiroshima",
+  "seq": 677575,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21908330",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677576,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20342960",
+  "kind": "removed",
+  "payload": {
+   "price": 20800000
+  },
+  "pref": "hiroshima",
+  "seq": 677577,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20343994",
+  "kind": "removed",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "hiroshima",
+  "seq": 677578,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21512899",
+  "kind": "removed",
+  "payload": {
+   "price": 22980000
+  },
+  "pref": "hiroshima",
+  "seq": 677579,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "78172881",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677580,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21514086",
+  "kind": "removed",
+  "payload": {
+   "price": 24980000
+  },
+  "pref": "hiroshima",
+  "seq": 677581,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21514173",
+  "kind": "removed",
+  "payload": {
+   "price": 24980000
+  },
+  "pref": "hiroshima",
+  "seq": 677582,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21514572",
+  "kind": "removed",
+  "payload": {
+   "price": 24980000
+  },
+  "pref": "hiroshima",
+  "seq": 677583,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21514638",
+  "kind": "removed",
+  "payload": {
+   "price": 24980000
+  },
+  "pref": "hiroshima",
+  "seq": 677584,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21903636",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677585,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21665643",
+  "kind": "removed",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "hiroshima",
+  "seq": 677586,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "74944317",
+  "kind": "removed",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "hiroshima",
+  "seq": 677587,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "77185174",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677588,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21373415",
+  "kind": "removed",
+  "payload": {
+   "price": 31950000
+  },
+  "pref": "hiroshima",
+  "seq": 677589,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21382625",
+  "kind": "removed",
+  "payload": {
+   "price": 32970000
+  },
+  "pref": "hiroshima",
+  "seq": 677590,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "71739235",
+  "kind": "removed",
+  "payload": {
+   "price": 6770000
+  },
+  "pref": "hiroshima",
+  "seq": 677591,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22132120",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677592,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22161954",
+  "kind": "removed",
+  "payload": {
+   "price": 28300000
+  },
+  "pref": "hiroshima",
+  "seq": 677593,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22161409",
+  "kind": "removed",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "hiroshima",
+  "seq": 677594,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22192993",
+  "kind": "removed",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "hiroshima",
+  "seq": 677595,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22193053",
+  "kind": "removed",
+  "payload": {
+   "price": 31950000
+  },
+  "pref": "hiroshima",
+  "seq": 677596,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22193008",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677597,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22193034",
+  "kind": "removed",
+  "payload": {
+   "price": 23300000
+  },
+  "pref": "hiroshima",
+  "seq": 677598,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22193002",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677599,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22192973",
+  "kind": "removed",
+  "payload": {
+   "price": 32970000
+  },
+  "pref": "hiroshima",
+  "seq": 677600,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22228771",
+  "kind": "removed",
+  "payload": {
+   "price": 34700000
+  },
+  "pref": "hiroshima",
+  "seq": 677601,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22174281",
+  "kind": "removed",
+  "payload": {
+   "price": 34500000
+  },
+  "pref": "hiroshima",
+  "seq": 677602,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22299612",
+  "kind": "removed",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "hiroshima",
+  "seq": 677603,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22299618",
+  "kind": "removed",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "hiroshima",
+  "seq": 677604,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22299615",
+  "kind": "removed",
+  "payload": {
+   "price": 40900000
+  },
+  "pref": "hiroshima",
+  "seq": 677605,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22299617",
+  "kind": "removed",
+  "payload": {
+   "price": 41900000
+  },
+  "pref": "hiroshima",
+  "seq": 677606,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20684927",
+  "kind": "removed",
+  "payload": {
+   "price": 26700000
+  },
+  "pref": "hiroshima",
+  "seq": 677607,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22308771",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677608,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22308770",
+  "kind": "removed",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "hiroshima",
+  "seq": 677609,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22308772",
+  "kind": "removed",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "hiroshima",
+  "seq": 677610,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22308767",
+  "kind": "removed",
+  "payload": {
+   "price": 34500000
+  },
+  "pref": "hiroshima",
+  "seq": 677611,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22308766",
+  "kind": "removed",
+  "payload": {
+   "price": 34700000
+  },
+  "pref": "hiroshima",
+  "seq": 677612,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "22321670",
+  "kind": "new",
+  "payload": {
+   "price": 36980000
+  },
+  "pref": "hiroshima",
+  "seq": 677613,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "22321671",
+  "kind": "new",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "hiroshima",
+  "seq": 677614,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "20642293",
+  "kind": "removed",
+  "payload": {
+   "price": 37980000
+  },
+  "pref": "hiroshima",
+  "seq": 677615,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "20642292",
+  "kind": "removed",
+  "payload": {
+   "price": 38980000
+  },
+  "pref": "hiroshima",
+  "seq": 677616,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "20642294",
+  "kind": "removed",
+  "payload": {
+   "price": 39980000
+  },
+  "pref": "hiroshima",
+  "seq": 677617,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "22193020",
+  "kind": "removed",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "hiroshima",
+  "seq": 677618,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21201664",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 32800000,
+   "price": 31800000
+  },
+  "pref": "hiroshima",
+  "seq": 677619,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "79001089",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677620,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20325894",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677621,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20393080",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677622,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20328954",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677623,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20813802",
+  "kind": "removed",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "hiroshima",
+  "seq": 677624,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "77461464",
+  "kind": "removed",
+  "payload": {
+   "price": 29300000
+  },
+  "pref": "hiroshima",
+  "seq": 677625,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20813406",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677626,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "79181816",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hiroshima",
+  "seq": 677627,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21367538",
+  "kind": "removed",
+  "payload": {
+   "price": 34980000
+  },
+  "pref": "hiroshima",
+  "seq": 677628,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "79030729",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677629,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20364942",
+  "kind": "removed",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "hiroshima",
+  "seq": 677630,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "79009791",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677631,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22067780",
+  "kind": "removed",
+  "payload": {
+   "price": 40850000
+  },
+  "pref": "hiroshima",
+  "seq": 677632,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192997",
+  "kind": "removed",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "hiroshima",
+  "seq": 677633,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192998",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677634,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22193047",
+  "kind": "removed",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "hiroshima",
+  "seq": 677635,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192989",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677636,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192976",
+  "kind": "removed",
+  "payload": {
+   "price": 44900000
+  },
+  "pref": "hiroshima",
+  "seq": 677637,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192974",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hiroshima",
+  "seq": 677638,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22192977",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677639,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22193004",
+  "kind": "removed",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "hiroshima",
+  "seq": 677640,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "20386443",
+  "kind": "relisted",
+  "payload": {
+   "price": 36700000
+  },
+  "pref": "hiroshima",
+  "seq": 677641,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "21786322",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31800000,
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677642,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "74683670",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677643,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "74614703",
+  "kind": "removed",
+  "payload": {
+   "price": 29900000
+  },
+  "pref": "hiroshima",
+  "seq": 677644,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34204",
+  "id": "22227221",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27970000,
+   "price": 27850000
+  },
+  "pref": "hiroshima",
+  "seq": 677645,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34204",
+  "id": "22227223",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31950000,
+   "price": 31830000
+  },
+  "pref": "hiroshima",
+  "seq": 677646,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34204",
+  "id": "21740305",
+  "kind": "removed",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "hiroshima",
+  "seq": 677647,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34204",
+  "id": "21193601",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677648,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "78408730",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25970000,
+   "price": 25850000
+  },
+  "pref": "hiroshima",
+  "seq": 677649,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "20759258",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25990000,
+   "price": 25870000
+  },
+  "pref": "hiroshima",
+  "seq": 677650,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "78684069",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25990000,
+   "price": 25870000
+  },
+  "pref": "hiroshima",
+  "seq": 677651,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "22227227",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26930000,
+   "price": 26850000
+  },
+  "pref": "hiroshima",
+  "seq": 677652,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "22227229",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27950000,
+   "price": 27890000
+  },
+  "pref": "hiroshima",
+  "seq": 677653,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "20946334",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29970000,
+   "price": 29890000
+  },
+  "pref": "hiroshima",
+  "seq": 677654,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21894555",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677655,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21913116",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677656,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21886332",
+  "kind": "removed",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677657,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "76956351",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27930000,
+   "price": 27890000
+  },
+  "pref": "hiroshima",
+  "seq": 677658,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22319475",
+  "kind": "new",
+  "payload": {
+   "price": 33980000
+  },
+  "pref": "hiroshima",
+  "seq": 677659,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22321959",
+  "kind": "new",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677660,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22313821",
+  "kind": "new",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "hiroshima",
+  "seq": 677661,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22313612",
+  "kind": "new",
+  "payload": {
+   "price": 45800000
+  },
+  "pref": "hiroshima",
+  "seq": 677662,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "21890542",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27990000,
+   "price": 26970000
+  },
+  "pref": "hiroshima",
+  "seq": 677663,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "77102304",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27930000,
+   "price": 27890000
+  },
+  "pref": "hiroshima",
+  "seq": 677664,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22320445",
+  "kind": "new",
+  "payload": {
+   "price": 22500000
+  },
+  "pref": "hiroshima",
+  "seq": 677665,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22320444",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677666,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22320442",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "hiroshima",
+  "seq": 677667,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22320443",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677668,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22114893",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26930000,
+   "price": 26870000
+  },
+  "pref": "hiroshima",
+  "seq": 677669,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20946329",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26930000,
+   "price": 26870000
+  },
+  "pref": "hiroshima",
+  "seq": 677670,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20946333",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27990000,
+   "price": 26970000
+  },
+  "pref": "hiroshima",
+  "seq": 677671,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "21505821",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27990000,
+   "price": 26970000
+  },
+  "pref": "hiroshima",
+  "seq": 677672,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "78210854",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27930000,
+   "price": 27890000
+  },
+  "pref": "hiroshima",
+  "seq": 677673,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20536299",
+  "kind": "relisted",
+  "payload": {
+   "price": 28900000
+  },
+  "pref": "hiroshima",
+  "seq": 677674,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22324146",
+  "kind": "new",
+  "payload": {
+   "price": 29830000
+  },
+  "pref": "hiroshima",
+  "seq": 677675,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22227226",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29950000,
+   "price": 29830000
+  },
+  "pref": "hiroshima",
+  "seq": 677676,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22323907",
+  "kind": "new",
+  "payload": {
+   "price": 34890000
+  },
+  "pref": "hiroshima",
+  "seq": 677677,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20946331",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34970000,
+   "price": 34890000
+  },
+  "pref": "hiroshima",
+  "seq": 677678,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "76326968",
+  "kind": "removed",
+  "payload": {
+   "price": 32970000
+  },
+  "pref": "hiroshima",
+  "seq": 677679,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "78740595",
+  "kind": "removed",
+  "payload": {
+   "price": 15040000
+  },
+  "pref": "hiroshima",
+  "seq": 677680,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "77613678",
+  "kind": "removed",
+  "payload": {
+   "price": 25500000
+  },
+  "pref": "hiroshima",
+  "seq": 677681,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22233981",
+  "kind": "removed",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "hiroshima",
+  "seq": 677682,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22233992",
+  "kind": "removed",
+  "payload": {
+   "price": 29950000
+  },
+  "pref": "hiroshima",
+  "seq": 677683,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "22158867",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34900000,
+   "price": 33900000
+  },
+  "pref": "hiroshima",
+  "seq": 677684,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "20864125",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677685,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "20873531",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677686,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "20519448",
+  "kind": "removed",
+  "payload": {
+   "price": 32930000
+  },
+  "pref": "hiroshima",
+  "seq": 677687,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "76310835",
+  "kind": "removed",
+  "payload": {
+   "price": 29980000
+  },
+  "pref": "hiroshima",
+  "seq": 677688,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "21791651",
+  "kind": "removed",
+  "payload": {
+   "price": 29400000
+  },
+  "pref": "hiroshima",
+  "seq": 677689,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "78514264",
+  "kind": "removed",
+  "payload": {
+   "price": 32930000
+  },
+  "pref": "hiroshima",
+  "seq": 677690,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "20885437",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677691,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "22143244",
+  "kind": "removed",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "hiroshima",
+  "seq": 677692,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22319746",
+  "kind": "new",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677693,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22319753",
+  "kind": "new",
+  "payload": {
+   "price": 38900000
+  },
+  "pref": "hiroshima",
+  "seq": 677694,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22319800",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677695,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "75590744",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677696,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "77936746",
+  "kind": "removed",
+  "payload": {
+   "price": 43000000
+  },
+  "pref": "hiroshima",
+  "seq": 677697,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193037",
+  "kind": "removed",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "hiroshima",
+  "seq": 677698,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22192982",
+  "kind": "removed",
+  "payload": {
+   "price": 32900000
+  },
+  "pref": "hiroshima",
+  "seq": 677699,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193041",
+  "kind": "removed",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "hiroshima",
+  "seq": 677700,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193052",
+  "kind": "removed",
+  "payload": {
+   "price": 39950000
+  },
+  "pref": "hiroshima",
+  "seq": 677701,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193006",
+  "kind": "removed",
+  "payload": {
+   "price": 25880000
+  },
+  "pref": "hiroshima",
+  "seq": 677702,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22192983",
+  "kind": "removed",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "hiroshima",
+  "seq": 677703,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193024",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677704,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22192988",
+  "kind": "removed",
+  "payload": {
+   "price": 43000000
+  },
+  "pref": "hiroshima",
+  "seq": 677705,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193007",
+  "kind": "removed",
+  "payload": {
+   "price": 43000000
+  },
+  "pref": "hiroshima",
+  "seq": 677706,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193042",
+  "kind": "removed",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "hiroshima",
+  "seq": 677707,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "20912744",
+  "kind": "removed",
+  "payload": {
+   "price": 19140000
+  },
+  "pref": "hiroshima",
+  "seq": 677708,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22214627",
+  "kind": "removed",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "hiroshima",
+  "seq": 677709,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22319837",
+  "kind": "new",
+  "payload": {
+   "price": 36800000
+  },
+  "pref": "hiroshima",
+  "seq": 677710,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "20609625",
+  "kind": "removed",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "hiroshima",
+  "seq": 677711,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "20636047",
+  "kind": "removed",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "hiroshima",
+  "seq": 677712,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "21320506",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "hiroshima",
+  "seq": 677713,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "21415234",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "hiroshima",
+  "seq": 677714,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "20932802",
+  "kind": "removed",
+  "payload": {
+   "price": 43500000
+  },
+  "pref": "hiroshima",
+  "seq": 677715,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "20743971",
+  "kind": "removed",
+  "payload": {
+   "price": 47500000
+  },
+  "pref": "hiroshima",
+  "seq": 677716,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "21640505",
+  "kind": "removed",
+  "payload": {
+   "price": 50970000
+  },
+  "pref": "hiroshima",
+  "seq": 677717,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22193028",
+  "kind": "removed",
+  "payload": {
+   "price": 47500000
+  },
+  "pref": "hiroshima",
+  "seq": 677718,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22193013",
+  "kind": "removed",
+  "payload": {
+   "price": 31990000
+  },
+  "pref": "hiroshima",
+  "seq": 677719,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22192991",
+  "kind": "removed",
+  "payload": {
+   "price": 43500000
+  },
+  "pref": "hiroshima",
+  "seq": 677720,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22193018",
+  "kind": "removed",
+  "payload": {
+   "price": 44500000
+  },
+  "pref": "hiroshima",
+  "seq": 677721,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "21415279",
+  "kind": "removed",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "hiroshima",
+  "seq": 677722,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "77495701",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "hiroshima",
+  "seq": 677723,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "77495717",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "hiroshima",
+  "seq": 677724,
+  "type": "new_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "22066942",
+  "kind": "removed",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hiroshima",
+  "seq": 677725,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22321320",
+  "kind": "new",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "hiroshima",
+  "seq": 677726,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21449964",
+  "kind": "removed",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "hiroshima",
+  "seq": 677727,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "20924976",
+  "kind": "removed",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "hiroshima",
+  "seq": 677728,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21505104",
+  "kind": "removed",
+  "payload": {
+   "price": 37800000
+  },
+  "pref": "hiroshima",
+  "seq": 677729,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "20721134",
+  "kind": "removed",
+  "payload": {
+   "price": 13500000
+  },
+  "pref": "hiroshima",
+  "seq": 677730,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21550662",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677731,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "75527223",
+  "kind": "removed",
+  "payload": {
+   "price": 54800000
+  },
+  "pref": "hiroshima",
+  "seq": 677732,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "21966441",
+  "kind": "removed",
+  "payload": {
+   "price": 37990000
+  },
+  "pref": "hiroshima",
+  "seq": 677733,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22010270",
+  "kind": "removed",
+  "payload": {
+   "price": 14900000
+  },
+  "pref": "hiroshima",
+  "seq": 677734,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34102",
+  "id": "22109047",
+  "kind": "removed",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "hiroshima",
+  "seq": 677735,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "72662475",
+  "kind": "removed",
+  "payload": {
+   "price": 25880000
+  },
+  "pref": "hiroshima",
+  "seq": 677736,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "74577459",
+  "kind": "removed",
+  "payload": {
+   "price": 25880000
+  },
+  "pref": "hiroshima",
+  "seq": 677737,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "20214263",
+  "kind": "removed",
+  "payload": {
+   "price": 25880000
+  },
+  "pref": "hiroshima",
+  "seq": 677738,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22060939",
+  "kind": "removed",
+  "payload": {
+   "price": 2980000
+  },
+  "pref": "hiroshima",
+  "seq": 677739,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193005",
+  "kind": "removed",
+  "payload": {
+   "price": 36990000
+  },
+  "pref": "hiroshima",
+  "seq": 677740,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22192969",
+  "kind": "removed",
+  "payload": {
+   "price": 38800000
+  },
+  "pref": "hiroshima",
+  "seq": 677741,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193027",
+  "kind": "removed",
+  "payload": {
+   "price": 43000000
+  },
+  "pref": "hiroshima",
+  "seq": 677742,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193022",
+  "kind": "removed",
+  "payload": {
+   "price": 45500000
+  },
+  "pref": "hiroshima",
+  "seq": 677743,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22193043",
+  "kind": "removed",
+  "payload": {
+   "price": 45500000
+  },
+  "pref": "hiroshima",
+  "seq": 677744,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22308769",
+  "kind": "removed",
+  "payload": {
+   "price": 39300000
+  },
+  "pref": "hiroshima",
+  "seq": 677745,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34103",
+  "id": "22308768",
+  "kind": "removed",
+  "payload": {
+   "price": 41300000
+  },
+  "pref": "hiroshima",
+  "seq": 677746,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "22322323",
+  "kind": "new",
+  "payload": {
+   "price": 10800000
+  },
+  "pref": "hiroshima",
+  "seq": 677747,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "21367768",
+  "kind": "removed",
+  "payload": {
+   "price": 19990000
+  },
+  "pref": "hiroshima",
+  "seq": 677748,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34104",
+  "id": "21919569",
+  "kind": "removed",
+  "payload": {
+   "price": 24980000
+  },
+  "pref": "hiroshima",
+  "seq": 677749,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22151619",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21900000,
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677750,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78964541",
+  "kind": "relisted",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677751,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78929968",
+  "kind": "removed",
+  "payload": {
+   "price": 23990000
+  },
+  "pref": "hiroshima",
+  "seq": 677752,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "76158949",
+  "kind": "removed",
+  "payload": {
+   "price": 25000000
+  },
+  "pref": "hiroshima",
+  "seq": 677753,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20401751",
+  "kind": "removed",
+  "payload": {
+   "price": 25980000
+  },
+  "pref": "hiroshima",
+  "seq": 677754,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21611941",
+  "kind": "removed",
+  "payload": {
+   "price": 32500000
+  },
+  "pref": "hiroshima",
+  "seq": 677755,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21424094",
+  "kind": "removed",
+  "payload": {
+   "price": 38500000
+  },
+  "pref": "hiroshima",
+  "seq": 677756,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21923163",
+  "kind": "removed",
+  "payload": {
+   "price": 12990000
+  },
+  "pref": "hiroshima",
+  "seq": 677757,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20665663",
+  "kind": "removed",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677758,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21181277",
+  "kind": "removed",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677759,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "20993833",
+  "kind": "removed",
+  "payload": {
+   "price": 42000000
+  },
+  "pref": "hiroshima",
+  "seq": 677760,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "21955018",
+  "kind": "removed",
+  "payload": {
+   "price": 12000000
+  },
+  "pref": "hiroshima",
+  "seq": 677761,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22039652",
+  "kind": "removed",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "hiroshima",
+  "seq": 677762,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22058462",
+  "kind": "removed",
+  "payload": {
+   "price": 77000000
+  },
+  "pref": "hiroshima",
+  "seq": 677763,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22037287",
+  "kind": "removed",
+  "payload": {
+   "price": 44800000
+  },
+  "pref": "hiroshima",
+  "seq": 677764,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "78841206",
+  "kind": "removed",
+  "payload": {
+   "price": 23990000
+  },
+  "pref": "hiroshima",
+  "seq": 677765,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193012",
+  "kind": "removed",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "hiroshima",
+  "seq": 677766,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193016",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677767,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "22193029",
+  "kind": "removed",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "hiroshima",
+  "seq": 677768,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34105",
+  "id": "75694178",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677769,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319699",
+  "kind": "new",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677770,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319640",
+  "kind": "new",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hiroshima",
+  "seq": 677771,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22319747",
+  "kind": "new",
+  "payload": {
+   "price": 28500000
+  },
+  "pref": "hiroshima",
+  "seq": 677772,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21743338",
+  "kind": "removed",
+  "payload": {
+   "price": 18000000
+  },
+  "pref": "hiroshima",
+  "seq": 677773,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21686539",
+  "kind": "removed",
+  "payload": {
+   "price": 18980000
+  },
+  "pref": "hiroshima",
+  "seq": 677774,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21902781",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677775,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21528104",
+  "kind": "removed",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "hiroshima",
+  "seq": 677776,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21850707",
+  "kind": "removed",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "hiroshima",
+  "seq": 677777,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21708275",
+  "kind": "removed",
+  "payload": {
+   "price": 21980000
+  },
+  "pref": "hiroshima",
+  "seq": 677778,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "77189000",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677779,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21850046",
+  "kind": "removed",
+  "payload": {
+   "price": 28500000
+  },
+  "pref": "hiroshima",
+  "seq": 677780,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "75615969",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677781,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "73567458",
+  "kind": "removed",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "hiroshima",
+  "seq": 677782,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21310185",
+  "kind": "removed",
+  "payload": {
+   "price": 2480000
+  },
+  "pref": "hiroshima",
+  "seq": 677783,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20956065",
+  "kind": "removed",
+  "payload": {
+   "price": 8100000
+  },
+  "pref": "hiroshima",
+  "seq": 677784,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21542856",
+  "kind": "removed",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hiroshima",
+  "seq": 677785,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21343926",
+  "kind": "removed",
+  "payload": {
+   "price": 12000000
+  },
+  "pref": "hiroshima",
+  "seq": 677786,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "20402133",
+  "kind": "removed",
+  "payload": {
+   "price": 14000000
+  },
+  "pref": "hiroshima",
+  "seq": 677787,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21822701",
+  "kind": "removed",
+  "payload": {
+   "price": 14800000
+  },
+  "pref": "hiroshima",
+  "seq": 677788,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21768732",
+  "kind": "removed",
+  "payload": {
+   "price": 17490000
+  },
+  "pref": "hiroshima",
+  "seq": 677789,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "75499400",
+  "kind": "removed",
+  "payload": {
+   "price": 19990000
+  },
+  "pref": "hiroshima",
+  "seq": 677790,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "21880450",
+  "kind": "removed",
+  "payload": {
+   "price": 25990000
+  },
+  "pref": "hiroshima",
+  "seq": 677791,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "74895739",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677792,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "77986721",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677793,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "74791431",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677794,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22162439",
+  "kind": "removed",
+  "payload": {
+   "price": 15990000
+  },
+  "pref": "hiroshima",
+  "seq": 677795,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22192968",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677796,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34106",
+  "id": "22193033",
+  "kind": "removed",
+  "payload": {
+   "price": 26800000
+  },
+  "pref": "hiroshima",
+  "seq": 677797,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "76759356",
+  "kind": "removed",
+  "payload": {
+   "price": 500000
+  },
+  "pref": "hiroshima",
+  "seq": 677798,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34107",
+  "id": "21965689",
+  "kind": "removed",
+  "payload": {
+   "price": 800000
+  },
+  "pref": "hiroshima",
+  "seq": 677799,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21555220",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 52800000,
+   "price": 49800000
+  },
+  "pref": "hiroshima",
+  "seq": 677800,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21762193",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 62000000,
+   "price": 60800000
+  },
+  "pref": "hiroshima",
+  "seq": 677801,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "20791587",
+  "kind": "removed",
+  "payload": {
+   "price": 25990000
+  },
+  "pref": "hiroshima",
+  "seq": 677802,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21324132",
+  "kind": "removed",
+  "payload": {
+   "price": 33500000
+  },
+  "pref": "hiroshima",
+  "seq": 677803,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21326998",
+  "kind": "removed",
+  "payload": {
+   "price": 10990000
+  },
+  "pref": "hiroshima",
+  "seq": 677804,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21771355",
+  "kind": "removed",
+  "payload": {
+   "price": 17990000
+  },
+  "pref": "hiroshima",
+  "seq": 677805,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21070586",
+  "kind": "removed",
+  "payload": {
+   "price": 17990000
+  },
+  "pref": "hiroshima",
+  "seq": 677806,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21320525",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677807,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "21281811",
+  "kind": "removed",
+  "payload": {
+   "price": 19990000
+  },
+  "pref": "hiroshima",
+  "seq": 677808,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22014233",
+  "kind": "removed",
+  "payload": {
+   "price": 24990000
+  },
+  "pref": "hiroshima",
+  "seq": 677809,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22193030",
+  "kind": "removed",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "hiroshima",
+  "seq": 677810,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22193025",
+  "kind": "removed",
+  "payload": {
+   "price": 34980000
+  },
+  "pref": "hiroshima",
+  "seq": 677811,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34108",
+  "id": "22240773",
+  "kind": "removed",
+  "payload": {
+   "price": 21990000
+  },
+  "pref": "hiroshima",
+  "seq": 677812,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "21271960",
+  "kind": "relisted",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "hiroshima",
+  "seq": 677813,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "21424287",
+  "kind": "removed",
+  "payload": {
+   "price": 3500000
+  },
+  "pref": "hiroshima",
+  "seq": 677814,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "75700138",
+  "kind": "removed",
+  "payload": {
+   "price": 33900000
+  },
+  "pref": "hiroshima",
+  "seq": 677815,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34202",
+  "id": "22312357",
+  "kind": "removed",
+  "payload": {
+   "price": 5600000
+  },
+  "pref": "hiroshima",
+  "seq": 677816,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34203",
+  "id": "22198137",
+  "kind": "removed",
+  "payload": {
+   "price": 4990000
+  },
+  "pref": "hiroshima",
+  "seq": 677817,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34204",
+  "id": "75435385",
+  "kind": "removed",
+  "payload": {
+   "price": 24900000
+  },
+  "pref": "hiroshima",
+  "seq": 677818,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21914230",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18800000,
+   "price": 17800000
+  },
+  "pref": "hiroshima",
+  "seq": 677819,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21753841",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 5200000,
+   "price": 4800000
+  },
+  "pref": "hiroshima",
+  "seq": 677820,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34205",
+  "id": "21697814",
+  "kind": "removed",
+  "payload": {
+   "price": 5000000
+  },
+  "pref": "hiroshima",
+  "seq": 677821,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22319630",
+  "kind": "new",
+  "payload": {
+   "price": 16590000
+  },
+  "pref": "hiroshima",
+  "seq": 677822,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20453511",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 4980000,
+   "price": 2980000
+  },
+  "pref": "hiroshima",
+  "seq": 677823,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22322134",
+  "kind": "new",
+  "payload": {
+   "price": 13000000
+  },
+  "pref": "hiroshima",
+  "seq": 677824,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22323983",
+  "kind": "new",
+  "payload": {
+   "price": 15800000
+  },
+  "pref": "hiroshima",
+  "seq": 677825,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "21085255",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 23000000,
+   "price": 17800000
+  },
+  "pref": "hiroshima",
+  "seq": 677826,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22321441",
+  "kind": "new",
+  "payload": {
+   "price": 17990000
+  },
+  "pref": "hiroshima",
+  "seq": 677827,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "21633711",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19990000,
+   "price": 18490000
+  },
+  "pref": "hiroshima",
+  "seq": 677828,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22320541",
+  "kind": "new",
+  "payload": {
+   "price": 19990000
+  },
+  "pref": "hiroshima",
+  "seq": 677829,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22323982",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "hiroshima",
+  "seq": 677830,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "21548568",
+  "kind": "removed",
+  "payload": {
+   "price": 7600000
+  },
+  "pref": "hiroshima",
+  "seq": 677831,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "22032059",
+  "kind": "removed",
+  "payload": {
+   "price": 12990000
+  },
+  "pref": "hiroshima",
+  "seq": 677832,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20526541",
+  "kind": "removed",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "hiroshima",
+  "seq": 677833,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34207",
+  "id": "20527347",
+  "kind": "removed",
+  "payload": {
+   "price": 15000000
+  },
+  "pref": "hiroshima",
+  "seq": 677834,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34208",
+  "id": "20943688",
+  "kind": "removed",
+  "payload": {
+   "price": 6000000
+  },
+  "pref": "hiroshima",
+  "seq": 677835,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34211",
+  "id": "21183109",
+  "kind": "removed",
+  "payload": {
+   "price": 11490000
+  },
+  "pref": "hiroshima",
+  "seq": 677836,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "22320574",
+  "kind": "new",
+  "payload": {
+   "price": 10990000
+  },
+  "pref": "hiroshima",
+  "seq": 677837,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34212",
+  "id": "73638961",
+  "kind": "removed",
+  "payload": {
+   "price": 12800000
+  },
+  "pref": "hiroshima",
+  "seq": 677838,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22066465",
+  "kind": "removed",
+  "payload": {
+   "price": 6000000
+  },
+  "pref": "hiroshima",
+  "seq": 677839,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22192970",
+  "kind": "removed",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "hiroshima",
+  "seq": 677840,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22192971",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "hiroshima",
+  "seq": 677841,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193044",
+  "kind": "removed",
+  "payload": {
+   "price": 29930000
+  },
+  "pref": "hiroshima",
+  "seq": 677842,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34213",
+  "id": "22193014",
+  "kind": "removed",
+  "payload": {
+   "price": 29940000
+  },
+  "pref": "hiroshima",
+  "seq": 677843,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "21909933",
+  "kind": "removed",
+  "payload": {
+   "price": 11990000
+  },
+  "pref": "hiroshima",
+  "seq": 677844,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "75137912",
+  "kind": "removed",
+  "payload": {
+   "price": 15800000
+  },
+  "pref": "hiroshima",
+  "seq": 677845,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22192980",
+  "kind": "removed",
+  "payload": {
+   "price": 22900000
+  },
+  "pref": "hiroshima",
+  "seq": 677846,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34300",
+  "id": "22229988",
+  "kind": "removed",
+  "payload": {
+   "price": 29990000
+  },
+  "pref": "hiroshima",
+  "seq": 677847,
+  "type": "used_house"
+ },
+ {
+  "area_code": "34101",
+  "id": "21443289",
+  "kind": "removed",
+  "payload": {
+   "price": 73800000
+  },
+  "pref": "hiroshima",
+  "seq": 677848,
+  "type": "land"
+ },
+ {
+  "area_code": "34103",
+  "id": "21390350",
+  "kind": "relisted",
+  "payload": {
+   "price": 17800000
+  },
+  "pref": "hiroshima",
+  "seq": 677849,
+  "type": "land"
+ },
+ {
+  "area_code": "34103",
+  "id": "73580518",
+  "kind": "relisted",
+  "payload": {
+   "price": 95000000
+  },
+  "pref": "hiroshima",
+  "seq": 677850,
+  "type": "land"
+ },
+ {
+  "area_code": "34103",
+  "id": "20256294",
+  "kind": "removed",
+  "payload": {
+   "price": 36900000
+  },
+  "pref": "hiroshima",
+  "seq": 677851,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22319376",
+  "kind": "new",
+  "payload": {
+   "price": 26900000
+  },
+  "pref": "hiroshima",
+  "seq": 677852,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "77136545",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 2900000,
+   "price": 1800000
+  },
+  "pref": "hiroshima",
+  "seq": 677853,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22323439",
+  "kind": "new",
+  "payload": {
+   "price": 10800000
+  },
+  "pref": "hiroshima",
+  "seq": 677854,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "77656296",
+  "kind": "new",
+  "payload": {
+   "price": 20800000
+  },
+  "pref": "hiroshima",
+  "seq": 677855,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22319702",
+  "kind": "new",
+  "payload": {
+   "price": 26200000
+  },
+  "pref": "hiroshima",
+  "seq": 677856,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22308278",
+  "kind": "new",
+  "payload": {
+   "price": 63000000
+  },
+  "pref": "hiroshima",
+  "seq": 677857,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "73190467",
+  "kind": "removed",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "hiroshima",
+  "seq": 677858,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22080506",
+  "kind": "removed",
+  "payload": {
+   "price": 7980000
+  },
+  "pref": "hiroshima",
+  "seq": 677859,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22083849",
+  "kind": "removed",
+  "payload": {
+   "price": 19990000
+  },
+  "pref": "hiroshima",
+  "seq": 677860,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "79144682",
+  "kind": "removed",
+  "payload": {
+   "price": 40430000
+  },
+  "pref": "hiroshima",
+  "seq": 677861,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "21650381",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677862,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "79122738",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 7300000,
+   "price": 6800000
+  },
+  "pref": "hiroshima",
+  "seq": 677863,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "22319867",
+  "kind": "new",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "hiroshima",
+  "seq": 677864,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "76739249",
+  "kind": "new",
+  "payload": {
+   "price": 8800000
+  },
+  "pref": "hiroshima",
+  "seq": 677865,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "79109958",
+  "kind": "relisted",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "hiroshima",
+  "seq": 677866,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "22314839",
+  "kind": "new",
+  "payload": {
+   "price": 15400000
+  },
+  "pref": "hiroshima",
+  "seq": 677867,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "22267817",
+  "kind": "new",
+  "payload": {
+   "price": 17500000
+  },
+  "pref": "hiroshima",
+  "seq": 677868,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "22321669",
+  "kind": "new",
+  "payload": {
+   "price": 250000000
+  },
+  "pref": "hiroshima",
+  "seq": 677869,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "20436575",
+  "kind": "removed",
+  "payload": {
+   "price": 15980000
+  },
+  "pref": "hiroshima",
+  "seq": 677870,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "78537703",
+  "kind": "removed",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "hiroshima",
+  "seq": 677871,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "75151319",
+  "kind": "removed",
+  "payload": {
+   "price": 17500000
+  },
+  "pref": "hiroshima",
+  "seq": 677872,
+  "type": "land"
+ },
+ {
+  "area_code": "34105",
+  "id": "21522808",
+  "kind": "removed",
+  "payload": {
+   "price": 18980000
+  },
+  "pref": "hiroshima",
+  "seq": 677873,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "22312416",
+  "kind": "new",
+  "payload": {
+   "price": 7800000
+  },
+  "pref": "hiroshima",
+  "seq": 677874,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "73815952",
+  "kind": "removed",
+  "payload": {
+   "price": 3800000
+  },
+  "pref": "hiroshima",
+  "seq": 677875,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "78453015",
+  "kind": "removed",
+  "payload": {
+   "price": 5800000
+  },
+  "pref": "hiroshima",
+  "seq": 677876,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "71739235",
+  "kind": "removed",
+  "payload": {
+   "price": 6770000
+  },
+  "pref": "hiroshima",
+  "seq": 677877,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "20865923",
+  "kind": "removed",
+  "payload": {
+   "price": 6900000
+  },
+  "pref": "hiroshima",
+  "seq": 677878,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "21013585",
+  "kind": "removed",
+  "payload": {
+   "price": 19800000
+  },
+  "pref": "hiroshima",
+  "seq": 677879,
+  "type": "land"
+ },
+ {
+  "area_code": "34106",
+  "id": "22083909",
+  "kind": "removed",
+  "payload": {
+   "price": 9800000
+  },
+  "pref": "hiroshima",
+  "seq": 677880,
+  "type": "land"
+ },
+ {
+  "area_code": "34107",
+  "id": "22321646",
+  "kind": "new",
+  "payload": {
+   "price": 9980000
+  },
+  "pref": "hiroshima",
+  "seq": 677881,
+  "type": "land"
+ },
+ {
+  "area_code": "34107",
+  "id": "22069627",
+  "kind": "removed",
+  "payload": {
+   "price": 10000000
+  },
+  "pref": "hiroshima",
+  "seq": 677882,
+  "type": "land"
+ },
+ {
+  "area_code": "34107",
+  "id": "22082956",
+  "kind": "removed",
+  "payload": {
+   "price": 2800000
+  },
+  "pref": "hiroshima",
+  "seq": 677883,
+  "type": "land"
+ },
+ {
+  "area_code": "34108",
+  "id": "21364481",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 28980000,
+   "price": 27980000
+  },
+  "pref": "hiroshima",
+  "seq": 677884,
+  "type": "land"
+ },
+ {
+  "area_code": "34108",
+  "id": "20275794",
+  "kind": "removed",
+  "payload": {
+   "price": 14800000
+  },
+  "pref": "hiroshima",
+  "seq": 677885,
+  "type": "land"
+ },
+ {
+  "area_code": "34202",
+  "id": "89867399",
+  "kind": "removed",
+  "payload": {
+   "price": 4500000
+  },
+  "pref": "hiroshima",
+  "seq": 677886,
+  "type": "land"
+ },
+ {
+  "area_code": "34202",
+  "id": "73230615",
+  "kind": "removed",
+  "payload": {
+   "price": 5000000
+  },
+  "pref": "hiroshima",
+  "seq": 677887,
+  "type": "land"
+ },
+ {
+  "area_code": "34202",
+  "id": "79190159",
+  "kind": "removed",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "hiroshima",
+  "seq": 677888,
+  "type": "land"
+ },
+ {
+  "area_code": "34202",
+  "id": "22082316",
+  "kind": "removed",
+  "payload": {
+   "price": 600000
+  },
+  "pref": "hiroshima",
+  "seq": 677889,
+  "type": "land"
+ },
+ {
+  "area_code": "34203",
+  "id": "22081306",
+  "kind": "removed",
+  "payload": {
+   "price": 800000
+  },
+  "pref": "hiroshima",
+  "seq": 677890,
+  "type": "land"
+ },
+ {
+  "area_code": "34204",
+  "id": "76108617",
+  "kind": "removed",
+  "payload": {
+   "price": 13000000
+  },
+  "pref": "hiroshima",
+  "seq": 677891,
+  "type": "land"
+ },
+ {
+  "area_code": "34204",
+  "id": "22044155",
+  "kind": "removed",
+  "payload": {
+   "price": 7200000
+  },
+  "pref": "hiroshima",
+  "seq": 677892,
+  "type": "land"
+ },
+ {
+  "area_code": "34205",
+  "id": "79143183",
+  "kind": "removed",
+  "payload": {
+   "price": 3800000
+  },
+  "pref": "hiroshima",
+  "seq": 677893,
+  "type": "land"
+ },
+ {
+  "area_code": "34205",
+  "id": "22037719",
+  "kind": "removed",
+  "payload": {
+   "price": 17900000
+  },
+  "pref": "hiroshima",
+  "seq": 677894,
+  "type": "land"
+ },
+ {
+  "area_code": "34207",
+  "id": "21791266",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 4900000,
+   "price": 3500000
+  },
+  "pref": "hiroshima",
+  "seq": 677895,
+  "type": "land"
+ },
+ {
+  "area_code": "34207",
+  "id": "78689723",
+  "kind": "removed",
+  "payload": {
+   "price": 3800000
+  },
+  "pref": "hiroshima",
+  "seq": 677896,
+  "type": "land"
+ },
+ {
+  "area_code": "34207",
+  "id": "78740595",
+  "kind": "removed",
+  "payload": {
+   "price": 15040000
+  },
+  "pref": "hiroshima",
+  "seq": 677897,
+  "type": "land"
+ },
+ {
+  "area_code": "34207",
+  "id": "75743311",
+  "kind": "removed",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "hiroshima",
+  "seq": 677898,
+  "type": "land"
+ },
+ {
+  "area_code": "34209",
+  "id": "75362834",
+  "kind": "removed",
+  "payload": {
+   "price": 2000000
+  },
+  "pref": "hiroshima",
+  "seq": 677899,
+  "type": "land"
+ },
+ {
+  "area_code": "34209",
+  "id": "75360456",
+  "kind": "removed",
+  "payload": {
+   "price": 3800000
+  },
+  "pref": "hiroshima",
+  "seq": 677900,
+  "type": "land"
+ },
+ {
+  "area_code": "34209",
+  "id": "22081006",
+  "kind": "removed",
+  "payload": {
+   "price": 8000000
+  },
+  "pref": "hiroshima",
+  "seq": 677901,
+  "type": "land"
+ },
+ {
+  "area_code": "34212",
+  "id": "22321370",
+  "kind": "new",
+  "payload": {
+   "price": 15800000
+  },
+  "pref": "hiroshima",
+  "seq": 677902,
+  "type": "land"
+ },
+ {
+  "area_code": "34212",
+  "id": "20338631",
+  "kind": "removed",
+  "payload": {
+   "price": 3500000
+  },
+  "pref": "hiroshima",
+  "seq": 677903,
+  "type": "land"
+ },
+ {
+  "area_code": "34212",
+  "id": "78624695",
+  "kind": "removed",
+  "payload": {
+   "price": 5500000
+  },
+  "pref": "hiroshima",
+  "seq": 677904,
+  "type": "land"
+ },
+ {
+  "area_code": "34213",
+  "id": "22083957",
+  "kind": "removed",
+  "payload": {
+   "price": 800000
+  },
+  "pref": "hiroshima",
+  "seq": 677905,
+  "type": "land"
+ },
+ {
+  "area_code": "34213",
+  "id": "22103783",
+  "kind": "removed",
+  "payload": {
+   "price": 8000000
+  },
+  "pref": "hiroshima",
+  "seq": 677906,
+  "type": "land"
+ },
+ {
+  "area_code": "34213",
+  "id": "20912744",
+  "kind": "removed",
+  "payload": {
+   "price": 19140000
+  },
+  "pref": "hiroshima",
+  "seq": 677907,
+  "type": "land"
+ },
+ {
+  "area_code": "34215",
+  "id": "22084024",
+  "kind": "removed",
+  "payload": {
+   "price": 2000000
+  },
+  "pref": "hiroshima",
+  "seq": 677908,
+  "type": "land"
+ },
+ {
+  "area_code": "34215",
+  "id": "22084108",
+  "kind": "removed",
+  "payload": {
+   "price": 4900000
+  },
+  "pref": "hiroshima",
+  "seq": 677909,
+  "type": "land"
+ },
+ {
+  "area_code": "34215",
+  "id": "22084389",
+  "kind": "removed",
+  "payload": {
+   "price": 9670000
+  },
+  "pref": "hiroshima",
+  "seq": 677910,
+  "type": "land"
+ },
+ {
+  "area_code": "34300",
+  "id": "20289432",
+  "kind": "removed",
+  "payload": {
+   "price": 6800000
+  },
+  "pref": "hiroshima",
+  "seq": 677911,
+  "type": "land"
+ },
+ {
+  "area_code": "34300",
+  "id": "20488677",
+  "kind": "removed",
+  "payload": {
+   "price": 15800000
+  },
+  "pref": "hiroshima",
+  "seq": 677912,
+  "type": "land"
+ },
+ {
+  "area_code": "34300",
+  "id": "22084187",
+  "kind": "removed",
+  "payload": {
+   "price": 5500000
+  },
+  "pref": "hiroshima",
+  "seq": 677913,
+  "type": "land"
+ },
+ {
+  "area_code": "34300",
+  "id": "21994683",
+  "kind": "removed",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "hiroshima",
+  "seq": 677914,
+  "type": "land"
+ },
+ {
+  "area_code": "34104",
+  "id": "22244985",
+  "kind": "new",
+  "payload": {
+   "price": 165000000
+  },
+  "pref": "hiroshima",
+  "seq": 677915,
+  "type": "new_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "67727214",
+  "kind": "removed",
+  "payload": {
+   "price": 49900000
+  },
+  "pref": "hiroshima",
+  "seq": 677916,
+  "type": "new_condo"
+ },
+ {
+  "area_code": "34104",
+  "id": "67735204",
+  "kind": "removed",
+  "payload": {
+   "price": 76900000
+  },
+  "pref": "hiroshima",
+  "seq": 677917,
+  "type": "new_condo"
+ },
+ {
+  "area_code": "34207",
+  "id": "67728930",
+  "kind": "removed",
+  "payload": {
+   "price": 36780000
+  },
+  "pref": "hiroshima",
+  "seq": 677918,
+  "type": "new_condo"
+ },
+ {
+  "area_code": "34300",
+  "id": "67734984",
+  "kind": "removed",
+  "payload": {
+   "price": 48800000
+  },
+  "pref": "hiroshima",
+  "seq": 677919,
+  "type": "new_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "22048169",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27700000,
+   "price": 27400000
+  },
+  "pref": "nagasaki",
+  "seq": 677920,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "21993568",
+  "kind": "removed",
+  "payload": {
+   "price": 45500000
+  },
+  "pref": "nagasaki",
+  "seq": 677921,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "21902145",
+  "kind": "removed",
+  "payload": {
+   "price": 3900000
+  },
+  "pref": "nagasaki",
+  "seq": 677922,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "78906596",
+  "kind": "removed",
+  "payload": {
+   "price": 6900000
+  },
+  "pref": "nagasaki",
+  "seq": 677923,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "20636979",
+  "kind": "removed",
+  "payload": {
+   "price": 8500000
+  },
+  "pref": "nagasaki",
+  "seq": 677924,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "77311007",
+  "kind": "removed",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "nagasaki",
+  "seq": 677925,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "21586916",
+  "kind": "removed",
+  "payload": {
+   "price": 37900000
+  },
+  "pref": "nagasaki",
+  "seq": 677926,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "20836170",
+  "kind": "removed",
+  "payload": {
+   "price": 41900000
+  },
+  "pref": "nagasaki",
+  "seq": 677927,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "22067756",
+  "kind": "removed",
+  "payload": {
+   "price": 42500000
+  },
+  "pref": "nagasaki",
+  "seq": 677928,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "77014202",
+  "kind": "removed",
+  "payload": {
+   "price": 45000000
+  },
+  "pref": "nagasaki",
+  "seq": 677929,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "21911424",
+  "kind": "removed",
+  "payload": {
+   "price": 148000000
+  },
+  "pref": "nagasaki",
+  "seq": 677930,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "20279568",
+  "kind": "removed",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "nagasaki",
+  "seq": 677931,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42202",
+  "id": "21945687",
+  "kind": "removed",
+  "payload": {
+   "price": 24000000
+  },
+  "pref": "nagasaki",
+  "seq": 677932,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42300",
+  "id": "78455332",
+  "kind": "removed",
+  "payload": {
+   "price": 36500000
+  },
+  "pref": "nagasaki",
+  "seq": 677933,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "42201",
+  "id": "21752222",
+  "kind": "removed",
+  "payload": {
+   "price": 25880000
+  },
+  "pref": "nagasaki",
+  "seq": 677934,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "21752223",
+  "kind": "removed",
+  "payload": {
+   "price": 26880000
+  },
+  "pref": "nagasaki",
+  "seq": 677935,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "21548622",
+  "kind": "removed",
+  "payload": {
+   "price": 35800000
+  },
+  "pref": "nagasaki",
+  "seq": 677936,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42202",
+  "id": "22253860",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 47900000,
+   "price": 44900000
+  },
+  "pref": "nagasaki",
+  "seq": 677937,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42204",
+  "id": "20658402",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25998000,
+   "price": 24998000
+  },
+  "pref": "nagasaki",
+  "seq": 677938,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42204",
+  "id": "22323156",
+  "kind": "new",
+  "payload": {
+   "price": 46989000
+  },
+  "pref": "nagasaki",
+  "seq": 677939,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "22322911",
+  "kind": "new",
+  "payload": {
+   "price": 46180000
+  },
+  "pref": "nagasaki",
+  "seq": 677940,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "78806626",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 44300000,
+   "price": 42300000
+  },
+  "pref": "nagasaki",
+  "seq": 677941,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "21556504",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 37800000,
+   "price": 36800000
+  },
+  "pref": "nagasaki",
+  "seq": 677942,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "21313998",
+  "kind": "removed",
+  "payload": {
+   "price": 18880000
+  },
+  "pref": "nagasaki",
+  "seq": 677943,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "77930897",
+  "kind": "removed",
+  "payload": {
+   "price": 28700000
+  },
+  "pref": "nagasaki",
+  "seq": 677944,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "21672191",
+  "kind": "removed",
+  "payload": {
+   "price": 23880000
+  },
+  "pref": "nagasaki",
+  "seq": 677945,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "21975699",
+  "kind": "removed",
+  "payload": {
+   "price": 41800000
+  },
+  "pref": "nagasaki",
+  "seq": 677946,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42213",
+  "id": "21615381",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33800000,
+   "price": 34800000
+  },
+  "pref": "nagasaki",
+  "seq": 677947,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42320",
+  "id": "21671852",
+  "kind": "removed",
+  "payload": {
+   "price": 21880000
+  },
+  "pref": "nagasaki",
+  "seq": 677948,
+  "type": "new_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "22320096",
+  "kind": "new",
+  "payload": {
+   "price": 6990000
+  },
+  "pref": "nagasaki",
+  "seq": 677949,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "20833167",
+  "kind": "relisted",
+  "payload": {
+   "price": 15490000
+  },
+  "pref": "nagasaki",
+  "seq": 677950,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "78499976",
+  "kind": "removed",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "nagasaki",
+  "seq": 677951,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "78287146",
+  "kind": "removed",
+  "payload": {
+   "price": 23000000
+  },
+  "pref": "nagasaki",
+  "seq": 677952,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "22175423",
+  "kind": "removed",
+  "payload": {
+   "price": 15990000
+  },
+  "pref": "nagasaki",
+  "seq": 677953,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "20180432",
+  "kind": "removed",
+  "payload": {
+   "price": 17480000
+  },
+  "pref": "nagasaki",
+  "seq": 677954,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42202",
+  "id": "22117301",
+  "kind": "removed",
+  "payload": {
+   "price": 9500000
+  },
+  "pref": "nagasaki",
+  "seq": 677955,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42202",
+  "id": "22175257",
+  "kind": "removed",
+  "payload": {
+   "price": 17990000
+  },
+  "pref": "nagasaki",
+  "seq": 677956,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42203",
+  "id": "22164723",
+  "kind": "removed",
+  "payload": {
+   "price": 14990000
+  },
+  "pref": "nagasaki",
+  "seq": 677957,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42204",
+  "id": "22118711",
+  "kind": "removed",
+  "payload": {
+   "price": 13990000
+  },
+  "pref": "nagasaki",
+  "seq": 677958,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "21406000",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19998000,
+   "price": 18998000
+  },
+  "pref": "nagasaki",
+  "seq": 677959,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "22312429",
+  "kind": "new",
+  "payload": {
+   "price": 16500000
+  },
+  "pref": "nagasaki",
+  "seq": 677960,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42205",
+  "id": "78403869",
+  "kind": "removed",
+  "payload": {
+   "price": 23480000
+  },
+  "pref": "nagasaki",
+  "seq": 677961,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42300",
+  "id": "20180435",
+  "kind": "removed",
+  "payload": {
+   "price": 26480000
+  },
+  "pref": "nagasaki",
+  "seq": 677962,
+  "type": "used_house"
+ },
+ {
+  "area_code": "42201",
+  "id": "78499977",
+  "kind": "removed",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "nagasaki",
+  "seq": 677963,
+  "type": "land"
+ },
+ {
+  "area_code": "42201",
+  "id": "74569726",
+  "kind": "removed",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "nagasaki",
+  "seq": 677964,
+  "type": "land"
+ },
+ {
+  "area_code": "42201",
+  "id": "75445857",
+  "kind": "removed",
+  "payload": {
+   "price": 23000000
+  },
+  "pref": "nagasaki",
+  "seq": 677965,
+  "type": "land"
+ },
+ {
+  "area_code": "42202",
+  "id": "22319637",
+  "kind": "new",
+  "payload": {
+   "price": 4000000
+  },
+  "pref": "nagasaki",
+  "seq": 677966,
+  "type": "land"
+ },
+ {
+  "area_code": "42204",
+  "id": "75741596",
+  "kind": "removed",
+  "payload": {
+   "price": 7500000
+  },
+  "pref": "nagasaki",
+  "seq": 677967,
+  "type": "land"
+ },
+ {
+  "area_code": "42300",
+  "id": "20983749",
+  "kind": "removed",
+  "payload": {
+   "price": 14300000
+  },
+  "pref": "nagasaki",
+  "seq": 677968,
+  "type": "land"
+ }
+]
