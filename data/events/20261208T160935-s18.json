@@ -1,0 +1,907 @@
+[
+ {
+  "area_code": "29201",
+  "id": "22303619",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 13980000,
+   "price": 13500000
+  },
+  "pref": "nara",
+  "seq": 506240,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "29203",
+  "id": "22242129",
+  "kind": "new",
+  "payload": {
+   "price": 52800000
+  },
+  "pref": "nara",
+  "seq": 506241,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "29205",
+  "id": "21746572",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 7200000,
+   "price": 6500000
+  },
+  "pref": "nara",
+  "seq": 506242,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "29205",
+  "id": "22104342",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12900000,
+   "price": 11900000
+  },
+  "pref": "nara",
+  "seq": 506243,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "29201",
+  "id": "21950122",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 36900000,
+   "price": 35900000
+  },
+  "pref": "nara",
+  "seq": 506244,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "21989005",
+  "kind": "relisted",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "nara",
+  "seq": 506245,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "21989005",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 36900000,
+   "price": 35900000
+  },
+  "pref": "nara",
+  "seq": 506246,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "22317146",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 38800000,
+   "price": 37800000
+  },
+  "pref": "nara",
+  "seq": 506247,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "22164235",
+  "kind": "relisted",
+  "payload": {
+   "price": 49800000
+  },
+  "pref": "nara",
+  "seq": 506248,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29203",
+  "id": "22369772",
+  "kind": "new",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "nara",
+  "seq": 506249,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29203",
+  "id": "21373029",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33800000,
+   "price": 31800000
+  },
+  "pref": "nara",
+  "seq": 506250,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29203",
+  "id": "22320493",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33800000,
+   "price": 31800000
+  },
+  "pref": "nara",
+  "seq": 506251,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29203",
+  "id": "22129499",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34800000,
+   "price": 33800000
+  },
+  "pref": "nara",
+  "seq": 506252,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29204",
+  "id": "22369396",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "nara",
+  "seq": 506253,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29204",
+  "id": "21675108",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 32800000,
+   "price": 31800000
+  },
+  "pref": "nara",
+  "seq": 506254,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29204",
+  "id": "22369371",
+  "kind": "new",
+  "payload": {
+   "price": 31800000
+  },
+  "pref": "nara",
+  "seq": 506255,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29204",
+  "id": "22367297",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34800000,
+   "price": 32800000
+  },
+  "pref": "nara",
+  "seq": 506256,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29204",
+  "id": "21210855",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34800000,
+   "price": 32800000
+  },
+  "pref": "nara",
+  "seq": 506257,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "21495909",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506258,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "21675067",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506259,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "22195327",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506260,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "22369429",
+  "kind": "new",
+  "payload": {
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506261,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "21618388",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "nara",
+  "seq": 506262,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "21994348",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506263,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29206",
+  "id": "21751920",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 25800000
+  },
+  "pref": "nara",
+  "seq": 506264,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "22369858",
+  "kind": "new",
+  "payload": {
+   "price": 37900000
+  },
+  "pref": "nara",
+  "seq": 506265,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29210",
+  "id": "21610556",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26800000,
+   "price": 24800000
+  },
+  "pref": "nara",
+  "seq": 506266,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29210",
+  "id": "22370253",
+  "kind": "new",
+  "payload": {
+   "price": 47100000
+  },
+  "pref": "nara",
+  "seq": 506267,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29211",
+  "id": "21903696",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27800000,
+   "price": 26800000
+  },
+  "pref": "nara",
+  "seq": 506268,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29211",
+  "id": "22369960",
+  "kind": "new",
+  "payload": {
+   "price": 27980000
+  },
+  "pref": "nara",
+  "seq": 506269,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29211",
+  "id": "22314373",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 32900000,
+   "price": 31900000
+  },
+  "pref": "nara",
+  "seq": 506270,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29344",
+  "id": "21974523",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 38800000,
+   "price": 37800000
+  },
+  "pref": "nara",
+  "seq": 506271,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29342",
+  "id": "22369622",
+  "kind": "new",
+  "payload": {
+   "price": 27800000
+  },
+  "pref": "nara",
+  "seq": 506272,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29342",
+  "id": "22357029",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30800000,
+   "price": 29800000
+  },
+  "pref": "nara",
+  "seq": 506273,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29361",
+  "id": "21334735",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30800000,
+   "price": 29800000
+  },
+  "pref": "nara",
+  "seq": 506274,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29361",
+  "id": "22369536",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "nara",
+  "seq": 506275,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29361",
+  "id": "22197093",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30800000,
+   "price": 29800000
+  },
+  "pref": "nara",
+  "seq": 506276,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29361",
+  "id": "21035846",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 30800000,
+   "price": 29800000
+  },
+  "pref": "nara",
+  "seq": 506277,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29363",
+  "id": "22326292",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 28980000,
+   "price": 27980000
+  },
+  "pref": "nara",
+  "seq": 506278,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29426",
+  "id": "22370000",
+  "kind": "new",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "nara",
+  "seq": 506279,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29426",
+  "id": "21046437",
+  "kind": "relisted",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "nara",
+  "seq": 506280,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29424",
+  "id": "21762843",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24800000,
+   "price": 23800000
+  },
+  "pref": "nara",
+  "seq": 506281,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29424",
+  "id": "20500115",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24800000,
+   "price": 23800000
+  },
+  "pref": "nara",
+  "seq": 506282,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29424",
+  "id": "22369328",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "nara",
+  "seq": 506283,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29424",
+  "id": "21534590",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 28800000,
+   "price": 26800000
+  },
+  "pref": "nara",
+  "seq": 506284,
+  "type": "new_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "21432443",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24800000,
+   "price": 22800000
+  },
+  "pref": "nara",
+  "seq": 506285,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "22370227",
+  "kind": "new",
+  "payload": {
+   "price": 48000000
+  },
+  "pref": "nara",
+  "seq": 506286,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29201",
+  "id": "22369542",
+  "kind": "new",
+  "payload": {
+   "price": 48000000
+  },
+  "pref": "nara",
+  "seq": 506287,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29205",
+  "id": "22369950",
+  "kind": "new",
+  "payload": {
+   "price": 32800000
+  },
+  "pref": "nara",
+  "seq": 506288,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "22195565",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20990000,
+   "price": 19990000
+  },
+  "pref": "nara",
+  "seq": 506289,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "22306297",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20990000,
+   "price": 19990000
+  },
+  "pref": "nara",
+  "seq": 506290,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "21041264",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 20990000,
+   "price": 19990000
+  },
+  "pref": "nara",
+  "seq": 506291,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "22299453",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21800000,
+   "price": 20800000
+  },
+  "pref": "nara",
+  "seq": 506292,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29211",
+  "id": "21328517",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "nara",
+  "seq": 506293,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29344",
+  "id": "22199054",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21500000,
+   "price": 20990000
+  },
+  "pref": "nara",
+  "seq": 506294,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29344",
+  "id": "21039548",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21500000,
+   "price": 20990000
+  },
+  "pref": "nara",
+  "seq": 506295,
+  "type": "used_house"
+ },
+ {
+  "area_code": "29209",
+  "id": "22368694",
+  "kind": "new",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "nara",
+  "seq": 506296,
+  "type": "land"
+ },
+ {
+  "area_code": "29209",
+  "id": "22368693",
+  "kind": "new",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "nara",
+  "seq": 506297,
+  "type": "land"
+ },
+ {
+  "area_code": "29211",
+  "id": "22333206",
+  "kind": "new",
+  "payload": {
+   "price": 11600000
+  },
+  "pref": "nara",
+  "seq": 506298,
+  "type": "land"
+ },
+ {
+  "area_code": "29362",
+  "id": "75368859",
+  "kind": "relisted",
+  "payload": {
+   "price": 16800000
+  },
+  "pref": "nara",
+  "seq": 506299,
+  "type": "land"
+ },
+ {
+  "area_code": "39201",
+  "id": "21220899",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29700000,
+   "price": 27700000
+  },
+  "pref": "kochi",
+  "seq": 506300,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "21221132",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 31700000,
+   "price": 29700000
+  },
+  "pref": "kochi",
+  "seq": 506301,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "21556036",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29980000,
+   "price": 28980000
+  },
+  "pref": "kochi",
+  "seq": 506302,
+  "type": "new_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22158891",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 6800000,
+   "price": 5800000
+  },
+  "pref": "kochi",
+  "seq": 506303,
+  "type": "used_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22142270",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18800000,
+   "price": 17800000
+  },
+  "pref": "kochi",
+  "seq": 506304,
+  "type": "used_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "20089205",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34800000,
+   "price": 29800000
+  },
+  "pref": "kochi",
+  "seq": 506305,
+  "type": "used_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "78748564",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 45800000,
+   "price": 47800000
+  },
+  "pref": "kochi",
+  "seq": 506306,
+  "type": "used_house"
+ },
+ {
+  "area_code": "39201",
+  "id": "22368751",
+  "kind": "new",
+  "payload": {
+   "price": 25200000
+  },
+  "pref": "kochi",
+  "seq": 506307,
+  "type": "land"
+ },
+ {
+  "area_code": "39201",
+  "id": "22269949",
+  "kind": "new",
+  "payload": {
+   "price": 13000000
+  },
+  "pref": "kochi",
+  "seq": 506308,
+  "type": "land"
+ },
+ {
+  "area_code": "47300",
+  "id": "22174440",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 44900000,
+   "price": 43800000
+  },
+  "pref": "okinawa",
+  "seq": 506309,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "47210",
+  "id": "79222198",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29900000,
+   "price": 27900000
+  },
+  "pref": "okinawa",
+  "seq": 506310,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47210",
+  "id": "22230500",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29900000,
+   "price": 27900000
+  },
+  "pref": "okinawa",
+  "seq": 506311,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22370134",
+  "kind": "new",
+  "payload": {
+   "price": 35900000
+  },
+  "pref": "okinawa",
+  "seq": 506312,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22369560",
+  "kind": "new",
+  "payload": {
+   "price": 37900000
+  },
+  "pref": "okinawa",
+  "seq": 506313,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22369905",
+  "kind": "new",
+  "payload": {
+   "price": 39900000
+  },
+  "pref": "okinawa",
+  "seq": 506314,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47211",
+  "id": "22370446",
+  "kind": "new",
+  "payload": {
+   "price": 42900000
+  },
+  "pref": "okinawa",
+  "seq": 506315,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47212",
+  "id": "22369901",
+  "kind": "new",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "okinawa",
+  "seq": 506316,
+  "type": "new_house"
+ },
+ {
+  "area_code": "47320",
+  "id": "22103749",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 49900000,
+   "price": 47900000
+  },
+  "pref": "okinawa",
+  "seq": 506317,
+  "type": "new_house"
+ }
+]
