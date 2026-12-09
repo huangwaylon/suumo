@@ -1,0 +1,641 @@
+[
+ {
+  "area_code": "09201",
+  "id": "20277934",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 39800000,
+   "price": 38800000
+  },
+  "pref": "tochigi",
+  "seq": 683384,
+  "type": "new_house"
+ },
+ {
+  "area_code": "09204",
+  "id": "22375745",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "tochigi",
+  "seq": 683385,
+  "type": "new_house"
+ },
+ {
+  "area_code": "09360",
+  "id": "77668659",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 57200000,
+   "price": 54200000
+  },
+  "pref": "tochigi",
+  "seq": 683386,
+  "type": "new_house"
+ },
+ {
+  "area_code": "09201",
+  "id": "20063579",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 18800000,
+   "price": 16200000
+  },
+  "pref": "tochigi",
+  "seq": 683387,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09201",
+  "id": "22340421",
+  "kind": "new",
+  "payload": {
+   "price": 33800000
+  },
+  "pref": "tochigi",
+  "seq": 683388,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09201",
+  "id": "21934738",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 18900000
+  },
+  "pref": "tochigi",
+  "seq": 683389,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09201",
+  "id": "22375728",
+  "kind": "new",
+  "payload": {
+   "price": 26990000
+  },
+  "pref": "tochigi",
+  "seq": 683390,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09203",
+  "id": "22375795",
+  "kind": "new",
+  "payload": {
+   "price": 9990000
+  },
+  "pref": "tochigi",
+  "seq": 683391,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09204",
+  "id": "22375744",
+  "kind": "new",
+  "payload": {
+   "price": 17000000
+  },
+  "pref": "tochigi",
+  "seq": 683392,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09400",
+  "id": "22372009",
+  "kind": "new",
+  "payload": {
+   "price": 10900000
+  },
+  "pref": "tochigi",
+  "seq": 683393,
+  "type": "used_house"
+ },
+ {
+  "area_code": "09202",
+  "id": "73856543",
+  "kind": "relisted",
+  "payload": {
+   "price": 1230000
+  },
+  "pref": "tochigi",
+  "seq": 683394,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "97874095",
+  "kind": "relisted",
+  "payload": {
+   "price": 1500000
+  },
+  "pref": "tochigi",
+  "seq": 683395,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "96956646",
+  "kind": "relisted",
+  "payload": {
+   "price": 1800000
+  },
+  "pref": "tochigi",
+  "seq": 683396,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "21607601",
+  "kind": "relisted",
+  "payload": {
+   "price": 2500000
+  },
+  "pref": "tochigi",
+  "seq": 683397,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "77065028",
+  "kind": "relisted",
+  "payload": {
+   "price": 2900000
+  },
+  "pref": "tochigi",
+  "seq": 683398,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "95566646",
+  "kind": "relisted",
+  "payload": {
+   "price": 3580000
+  },
+  "pref": "tochigi",
+  "seq": 683399,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "72548833",
+  "kind": "relisted",
+  "payload": {
+   "price": 3800000
+  },
+  "pref": "tochigi",
+  "seq": 683400,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "21400191",
+  "kind": "relisted",
+  "payload": {
+   "price": 4500000
+  },
+  "pref": "tochigi",
+  "seq": 683401,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "21683142",
+  "kind": "relisted",
+  "payload": {
+   "price": 6500000
+  },
+  "pref": "tochigi",
+  "seq": 683402,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "72172433",
+  "kind": "relisted",
+  "payload": {
+   "price": 7100000
+  },
+  "pref": "tochigi",
+  "seq": 683403,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "77064934",
+  "kind": "relisted",
+  "payload": {
+   "price": 7200000
+  },
+  "pref": "tochigi",
+  "seq": 683404,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "20822721",
+  "kind": "relisted",
+  "payload": {
+   "price": 9000000
+  },
+  "pref": "tochigi",
+  "seq": 683405,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "21139838",
+  "kind": "relisted",
+  "payload": {
+   "price": 9500000
+  },
+  "pref": "tochigi",
+  "seq": 683406,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "95538575",
+  "kind": "relisted",
+  "payload": {
+   "price": 11800000
+  },
+  "pref": "tochigi",
+  "seq": 683407,
+  "type": "land"
+ },
+ {
+  "area_code": "09202",
+  "id": "21349009",
+  "kind": "relisted",
+  "payload": {
+   "price": 20000000
+  },
+  "pref": "tochigi",
+  "seq": 683408,
+  "type": "land"
+ },
+ {
+  "area_code": "25206",
+  "id": "22314959",
+  "kind": "new",
+  "payload": {
+   "price": 43800000
+  },
+  "pref": "shiga",
+  "seq": 683409,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "25209",
+  "id": "21939028",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "shiga",
+  "seq": 683410,
+  "type": "new_house"
+ },
+ {
+  "area_code": "32203",
+  "id": "21351988",
+  "kind": "new",
+  "payload": {
+   "price": 18000000
+  },
+  "pref": "shimane",
+  "seq": 683411,
+  "type": "used_house"
+ },
+ {
+  "area_code": "32203",
+  "id": "22375262",
+  "kind": "new",
+  "payload": {
+   "price": 21800000
+  },
+  "pref": "shimane",
+  "seq": 683412,
+  "type": "used_house"
+ },
+ {
+  "area_code": "32203",
+  "id": "75793280",
+  "kind": "new",
+  "payload": {
+   "price": 34000000
+  },
+  "pref": "shimane",
+  "seq": 683413,
+  "type": "used_house"
+ },
+ {
+  "area_code": "33101",
+  "id": "22205653",
+  "kind": "new",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "okayama",
+  "seq": 683414,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "33101",
+  "id": "22259527",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 42800000,
+   "price": 41800000
+  },
+  "pref": "okayama",
+  "seq": 683415,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33101",
+  "id": "22319196",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 45800000,
+   "price": 44900000
+  },
+  "pref": "okayama",
+  "seq": 683416,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33102",
+  "id": "21722067",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 33990000,
+   "price": 31990000
+  },
+  "pref": "okayama",
+  "seq": 683417,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33102",
+  "id": "20039561",
+  "kind": "new",
+  "payload": {
+   "price": 22800000
+  },
+  "pref": "okayama",
+  "seq": 683418,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33102",
+  "id": "22180205",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 34990000,
+   "price": 33990000
+  },
+  "pref": "okayama",
+  "seq": 683419,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33103",
+  "id": "21012365",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 19500000
+  },
+  "pref": "okayama",
+  "seq": 683420,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33103",
+  "id": "22375654",
+  "kind": "new",
+  "payload": {
+   "price": 23800000
+  },
+  "pref": "okayama",
+  "seq": 683421,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33103",
+  "id": "22069804",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 24990000,
+   "price": 23990000
+  },
+  "pref": "okayama",
+  "seq": 683422,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "20480401",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25800000,
+   "price": 25500000
+  },
+  "pref": "okayama",
+  "seq": 683423,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "21921966",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25990000,
+   "price": 24990000
+  },
+  "pref": "okayama",
+  "seq": 683424,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "21981821",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 25800000,
+   "price": 25500000
+  },
+  "pref": "okayama",
+  "seq": 683425,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "21722356",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 26990000,
+   "price": 25990000
+  },
+  "pref": "okayama",
+  "seq": 683426,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "21722234",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27990000,
+   "price": 26990000
+  },
+  "pref": "okayama",
+  "seq": 683427,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "78886436",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 28800000,
+   "price": 27800000
+  },
+  "pref": "okayama",
+  "seq": 683428,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33104",
+  "id": "21723905",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 29980000,
+   "price": 27990000
+  },
+  "pref": "okayama",
+  "seq": 683429,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21440487",
+  "kind": "relisted",
+  "payload": {
+   "price": 27500000
+  },
+  "pref": "okayama",
+  "seq": 683430,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21440487",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 27980000,
+   "price": 27500000
+  },
+  "pref": "okayama",
+  "seq": 683431,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21440758",
+  "kind": "relisted",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "okayama",
+  "seq": 683432,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21440758",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 35800000,
+   "price": 34800000
+  },
+  "pref": "okayama",
+  "seq": 683433,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33204",
+  "id": "21401940",
+  "kind": "relisted",
+  "payload": {
+   "price": 39800000
+  },
+  "pref": "okayama",
+  "seq": 683434,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33204",
+  "id": "21401940",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 43000000,
+   "price": 39800000
+  },
+  "pref": "okayama",
+  "seq": 683435,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33208",
+  "id": "21142736",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 21800000,
+   "price": 20800000
+  },
+  "pref": "okayama",
+  "seq": 683436,
+  "type": "new_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21092662",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 3800000,
+   "price": 2500000
+  },
+  "pref": "okayama",
+  "seq": 683437,
+  "type": "used_house"
+ },
+ {
+  "area_code": "33202",
+  "id": "21408375",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 13800000,
+   "price": 11800000
+  },
+  "pref": "okayama",
+  "seq": 683438,
+  "type": "used_house"
+ },
+ {
+  "area_code": "33102",
+  "id": "76355554",
+  "kind": "relisted",
+  "payload": {
+   "price": 34000000
+  },
+  "pref": "okayama",
+  "seq": 683439,
+  "type": "land"
+ }
+]
