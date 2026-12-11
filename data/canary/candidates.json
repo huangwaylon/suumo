@@ -1,12 +1,32 @@
 {
  "land": [
   [
+   "79191175",
+   "/tochi/tokyo/sc_musashino/nc_79191175/"
+  ],
+  [
    "79010185",
    "/tochi/tokyo/sc_kokubunji/nc_79010185/"
   ],
   [
    "78673313",
    "/tochi/tokyo/sc_shinjuku/nc_78673313/"
+  ],
+  [
+   "77878982",
+   "/tochi/tokyo/sc_kokubunji/nc_77878982/"
+  ],
+  [
+   "77694807",
+   "/tochi/tokyo/sc_suginami/nc_77694807/"
+  ],
+  [
+   "77608923",
+   "/tochi/tokyo/sc_mitaka/nc_77608923/"
+  ],
+  [
+   "76993649",
+   "/tochi/tokyo/sc_shinagawa/nc_76993649/"
   ],
   [
    "75252044",
@@ -27,26 +47,6 @@
   [
    "22389401",
    "/tochi/tokyo/sc_bunkyo/nc_22389401/"
-  ],
-  [
-   "22389399",
-   "/tochi/tokyo/sc_shinjuku/nc_22389399/"
-  ],
-  [
-   "22389315",
-   "/tochi/tokyo/sc_setagaya/nc_22389315/"
-  ],
-  [
-   "22389082",
-   "/tochi/tokyo/sc_setagaya/nc_22389082/"
-  ],
-  [
-   "22388879",
-   "/tochi/tokyo/sc_kunitachi/nc_22388879/"
-  ],
-  [
-   "22388859",
-   "/tochi/tokyo/sc_meguro/nc_22388859/"
   ]
  ],
  "new_condo": [
@@ -105,6 +105,10 @@
    "/ikkodate/tokyo/sc_setagaya/nc_78950892/"
   ],
   [
+   "78467915",
+   "/ikkodate/tokyo/sc_machida/nc_78467915/"
+  ],
+  [
    "22390091",
    "/ikkodate/tokyo/sc_higashimurayama/nc_22390091/"
   ],
@@ -143,13 +147,13 @@
   [
    "22389248",
    "/ikkodate/tokyo/sc_hamura/nc_22389248/"
-  ],
-  [
-   "22389206",
-   "/ikkodate/tokyo/sc_kita/nc_22389206/"
   ]
  ],
  "new_house/tochi": [
+  [
+   "78803466",
+   "/tochi/tokyo/sc_suginami/nc_78803466/"
+  ],
   [
    "22390325",
    "/tochi/tokyo/sc_ota/nc_22390325/"
@@ -193,60 +197,56 @@
   [
    "22386549",
    "/tochi/tokyo/sc_kunitachi/nc_22386549/"
-  ],
-  [
-   "22386548",
-   "/tochi/tokyo/sc_kunitachi/nc_22386548/"
   ]
  ],
  "used_condo": [
   [
+   "79225567",
+   "/ms/chuko/tokyo/sc_bunkyo/nc_79225567/"
+  ],
+  [
    "79190980",
    "/ms/chuko/tokyo/sc_inagi/nc_79190980/"
+  ],
+  [
+   "79177077",
+   "/ms/chuko/tokyo/sc_shinagawa/nc_79177077/"
   ],
   [
    "79116911",
    "/ms/chuko/tokyo/sc_bunkyo/nc_79116911/"
   ],
   [
+   "79094494",
+   "/ms/chuko/tokyo/sc_minato/nc_79094494/"
+  ],
+  [
    "79081281",
    "/ms/chuko/tokyo/sc_shinjuku/nc_79081281/"
+  ],
+  [
+   "79015205",
+   "/ms/chuko/tokyo/sc_shibuya/nc_79015205/"
   ],
   [
    "78998400",
    "/ms/chuko/tokyo/sc_minato/nc_78998400/"
   ],
   [
+   "78995471",
+   "/ms/chuko/tokyo/sc_minato/nc_78995471/"
+  ],
+  [
+   "78967150",
+   "/ms/chuko/tokyo/sc_shinjuku/nc_78967150/"
+  ],
+  [
+   "78943469",
+   "/ms/chuko/tokyo/sc_arakawa/nc_78943469/"
+  ],
+  [
    "78938529",
    "/ms/chuko/tokyo/sc_shibuya/nc_78938529/"
-  ],
-  [
-   "78896855",
-   "/ms/chuko/tokyo/sc_shinjuku/nc_78896855/"
-  ],
-  [
-   "78457345",
-   "/ms/chuko/tokyo/sc_shibuya/nc_78457345/"
-  ],
-  [
-   "78372816",
-   "/ms/chuko/tokyo/sc_fuchu/nc_78372816/"
-  ],
-  [
-   "77280776",
-   "/ms/chuko/tokyo/sc_minato/nc_77280776/"
-  ],
-  [
-   "76824439",
-   "/ms/chuko/tokyo/sc_suginami/nc_76824439/"
-  ],
-  [
-   "76195917",
-   "/ms/chuko/tokyo/sc_setagaya/nc_76195917/"
-  ],
-  [
-   "22390529",
-   "/ms/chuko/tokyo/sc_koto/nc_22390529/"
   ]
  ],
  "used_house": [
@@ -257,6 +257,10 @@
   [
    "78385349",
    "/chukoikkodate/tokyo/sc_hachioji/nc_78385349/"
+  ],
+  [
+   "77477487",
+   "/chukoikkodate/tokyo/sc_hachioji/nc_77477487/"
   ],
   [
    "76491088",
@@ -293,10 +297,6 @@
   [
    "22387068",
    "/chukoikkodate/tokyo/sc_mitaka/nc_22387068/"
-  ],
-  [
-   "22386755",
-   "/chukoikkodate/tokyo/sc_higashikurume/nc_22386755/"
   ]
  ]
 }
