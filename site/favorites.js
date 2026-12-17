@@ -11,7 +11,7 @@ import { photosOf } from "./listing.js";
 
 // The saved list is shared and kept on GitHub (saved.json, see suumo/saved.py): the heart opens a pre-filled
 // issue, a workflow applies it and rebuilds the site. Until then the request shows here as pending.
-const REPO = "https://github.com/huangwaylon/suumo";
+const REPO = "https://github.com/waymu/suumo";
 const PENDING_HOURS = 24;   // a request that never arrived (issue not sent) is forgotten after this
 
 // favs from the site's saved list and this browser's pending requests (dropped once the list shows them).

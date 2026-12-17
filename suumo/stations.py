@@ -31,7 +31,7 @@ QUERY = """SELECT ?ja ?kana ?en WHERE {
   ?s wdt:P31/wdt:P279* ?kind; rdfs:label ?ja FILTER(lang(?ja) = "ja")
   OPTIONAL { ?s wdt:P1814 ?kana } OPTIONAL { ?s rdfs:label ?en FILTER(lang(?en) = "en") }
 }"""
-USER_AGENT = "suumo-site/1.0 (https://github.com/huangwaylon/suumo)"  # Wikidata asks for a contact
+USER_AGENT = "suumo-site/1.0 (https://github.com/waymu/suumo)"  # Wikidata asks for a contact
 DELAY = 1.0  # seconds between queries
 
 

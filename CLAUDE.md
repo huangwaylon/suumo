@@ -2,7 +2,7 @@
 
 Tracks SUUMO (suumo.jp) for-sale listings in all 47 prefectures (`scope.toml`): crawls search results twice a day
 (05:07 and 15:07 JST, plus queue-only runs), fetches each listing's own page once, keeps lifecycle state in SQLite,
-exports JSONL to `data/`, and publishes a static search site on GitHub Pages (https://huangwaylon.github.io/suumo/).
+exports JSONL to `data/`, and publishes a static search site on GitHub Pages (https://waymu.github.io/suumo/).
 Everything runs on GitHub Actions: the crawl in 20 parallel shards (`crawl.yml`), the site build on every push
 (`pages.yml`). No raw HTML is kept: each listing page becomes a page record (`extract.py`) stored in the shard's
 state, and every field is derived from it. `data/<pref>/` is not in git: it is a snapshot asset on the release
@@ -212,7 +212,7 @@ nothing of ours but `parse`. `parse`, `extract`, `detail` and `catalog` are pure
   `uv run --with playwright==1.65.2 playwright install --only-shell chromium`). The smoke test drives the DOM (ids,
   roles, text) at desktop and phone sizes, offline (Leaflet from `tests/fixtures/leaflet/`, which must match map.js's
   SRI); `uv run pytest` skips it without Playwright. Workflows: `actionlint`, `shellcheck .github/scripts/*.sh`.
-- The real data/: `GH_REPO=huangwaylon/suumo .github/scripts/data.sh get data` (the snapshot the pointer names).
+- The real data/: `GH_REPO=waymu/suumo .github/scripts/data.sh get data` (the snapshot the pointer names).
 - Look at the site locally: `uv run python -m suumo site && cd _site && python3 -m http.server`.
 - Try changes on a copy: `--db`, `--data`, `--debug-dir` point anywhere. Derive changes: bump `PARSE_VERSION`, run
   on a downloaded state copy (re-derive at start) into a data/ from the snapshot, compare `snapshot.manifest`.

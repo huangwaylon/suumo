@@ -3,7 +3,7 @@
 Crawls SUUMO for-sale listings in the areas listed in `scope.toml` (all 47 prefectures), fetches each listing's own
 page once for the full spec, tracks listings as they appear, change price and disappear, exports the data as
 JSONL to `data/` (a snapshot on the release `suumo-data`, its pointer and the event log in git), and publishes a search site on GitHub Pages:
-**https://huangwaylon.github.io/suumo/**
+**https://waymu.github.io/suumo/**
 
 ## The site
 
@@ -191,7 +191,7 @@ problems change, and is closed once all checks pass. Run it by hand from the Act
 ## Running locally (development)
 
 `uv sync`, `uv run pytest -q` (tests use `tests/fixtures/`, no snapshot). The real `data/` (for `site`, `geocode`,
-`seed`, `rail`): `GH_REPO=huangwaylon/suumo .github/scripts/data.sh get data` (needs `gh` signed in; downloads the
+`seed`, `rail`): `GH_REPO=waymu/suumo .github/scripts/data.sh get data` (needs `gh` signed in; downloads the
 snapshot `data/snapshot.json` names, ~270 MB, and unpacks it). A clone that had `data/<pref>/` in git loses those files
 when it pulls the commit that untracked them: fetch the snapshot then. To try a run against real data without touching production: download one shard's
 state (`gh release download suumo-state -p 'state-3.db.zst'`, `zstd -d`), then
