@@ -1,0 +1,363 @@
+[
+ {
+  "area_code": "03211",
+  "id": "22001452",
+  "kind": "relisted",
+  "payload": {
+   "price": 20300000
+  },
+  "pref": "iwate",
+  "seq": 674329,
+  "type": "new_house"
+ },
+ {
+  "area_code": "03201",
+  "id": "21788140",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 19800000,
+   "price": 17800000
+  },
+  "pref": "iwate",
+  "seq": 674330,
+  "type": "used_house"
+ },
+ {
+  "area_code": "03209",
+  "id": "21943481",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 22000000,
+   "price": 21800000
+  },
+  "pref": "iwate",
+  "seq": 674331,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15103",
+  "id": "78799272",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 2000000,
+   "price": 1600000
+  },
+  "pref": "niigata",
+  "seq": 674332,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "15103",
+  "id": "22206954",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 37000000,
+   "price": 36000000
+  },
+  "pref": "niigata",
+  "seq": 674333,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "15102",
+  "id": "22434085",
+  "kind": "new",
+  "payload": {
+   "price": 34800000
+  },
+  "pref": "niigata",
+  "seq": 674334,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15202",
+  "id": "22432597",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "niigata",
+  "seq": 674335,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15202",
+  "id": "22432421",
+  "kind": "new",
+  "payload": {
+   "price": 30800000
+  },
+  "pref": "niigata",
+  "seq": 674336,
+  "type": "new_house"
+ },
+ {
+  "area_code": "15102",
+  "id": "22398606",
+  "kind": "new",
+  "payload": {
+   "price": 31300000
+  },
+  "pref": "niigata",
+  "seq": 674337,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15102",
+  "id": "22432093",
+  "kind": "new",
+  "payload": {
+   "price": 6300000
+  },
+  "pref": "niigata",
+  "seq": 674338,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15105",
+  "id": "22433733",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "niigata",
+  "seq": 674339,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15202",
+  "id": "78998480",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 4000000,
+   "price": 2770000
+  },
+  "pref": "niigata",
+  "seq": 674340,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15206",
+  "id": "22433982",
+  "kind": "new",
+  "payload": {
+   "price": 22990000
+  },
+  "pref": "niigata",
+  "seq": 674341,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15223",
+  "id": "22414787",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 14500000,
+   "price": 12500000
+  },
+  "pref": "niigata",
+  "seq": 674342,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15223",
+  "id": "22414486",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12500000,
+   "price": 14500000
+  },
+  "pref": "niigata",
+  "seq": 674343,
+  "type": "used_house"
+ },
+ {
+  "area_code": "15102",
+  "id": "22219967",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 13900000,
+   "price": 13800000
+  },
+  "pref": "niigata",
+  "seq": 674344,
+  "type": "land"
+ },
+ {
+  "area_code": "15208",
+  "id": "22313224",
+  "kind": "new",
+  "payload": {
+   "price": 6000000
+  },
+  "pref": "niigata",
+  "seq": 674345,
+  "type": "land"
+ },
+ {
+  "area_code": "15208",
+  "id": "20285524",
+  "kind": "relisted",
+  "payload": {
+   "price": 6610000
+  },
+  "pref": "niigata",
+  "seq": 674346,
+  "type": "land"
+ },
+ {
+  "area_code": "17203",
+  "id": "22420089",
+  "kind": "new",
+  "payload": {
+   "price": 34900000
+  },
+  "pref": "ishikawa",
+  "seq": 674347,
+  "type": "used_condo"
+ },
+ {
+  "area_code": "17201",
+  "id": "22432010",
+  "kind": "new",
+  "payload": {
+   "price": 28800000
+  },
+  "pref": "ishikawa",
+  "seq": 674348,
+  "type": "new_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "22432275",
+  "kind": "new",
+  "payload": {
+   "price": 29800000
+  },
+  "pref": "ishikawa",
+  "seq": 674349,
+  "type": "new_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "22433165",
+  "kind": "new",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "ishikawa",
+  "seq": 674350,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "21867145",
+  "kind": "relisted",
+  "payload": {
+   "price": 13800000
+  },
+  "pref": "ishikawa",
+  "seq": 674351,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "20469673",
+  "kind": "relisted",
+  "payload": {
+   "price": 22490000
+  },
+  "pref": "ishikawa",
+  "seq": 674352,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "21673485",
+  "kind": "relisted",
+  "payload": {
+   "price": 24800000
+  },
+  "pref": "ishikawa",
+  "seq": 674353,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "20875157",
+  "kind": "relisted",
+  "payload": {
+   "price": 34000000
+  },
+  "pref": "ishikawa",
+  "seq": 674354,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17203",
+  "id": "22431707",
+  "kind": "new",
+  "payload": {
+   "price": 48000000
+  },
+  "pref": "ishikawa",
+  "seq": 674355,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17211",
+  "id": "21867961",
+  "kind": "relisted",
+  "payload": {
+   "price": 9300000
+  },
+  "pref": "ishikawa",
+  "seq": 674356,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17211",
+  "id": "21559993",
+  "kind": "price_changed",
+  "payload": {
+   "old_price": 12000000,
+   "price": 9900000
+  },
+  "pref": "ishikawa",
+  "seq": 674357,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17211",
+  "id": "21344020",
+  "kind": "relisted",
+  "payload": {
+   "price": 22990000
+  },
+  "pref": "ishikawa",
+  "seq": 674358,
+  "type": "used_house"
+ },
+ {
+  "area_code": "17201",
+  "id": "22432475",
+  "kind": "new",
+  "payload": {
+   "price": 4500000
+  },
+  "pref": "ishikawa",
+  "seq": 674359,
+  "type": "land"
+ },
+ {
+  "area_code": "17210",
+  "id": "22381870",
+  "kind": "new",
+  "payload": {
+   "price": 16000000
+  },
+  "pref": "ishikawa",
+  "seq": 674360,
+  "type": "land"
+ }
+]
