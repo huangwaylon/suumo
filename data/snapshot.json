@@ -1,5 +1,5 @@
 {
- "asset": "data-20261219T0910-50413706578-1.tar.zst",
+ "asset": "data-20261219T1405-50446248952-1.tar.zst",
  "groups": {
   "aichi/areas.json": {
    "files": 1,
@@ -1323,7 +1323,7 @@
   "tokyo/land": {
    "files": 52,
    "records": 8976,
-   "sha256": "9cb0c2982eabc8fbb406c4c2cea2ab92bda7661774c5c617ae0d84cb6ece387e"
+   "sha256": "cc51abf823303c7be6621153140bdc24bdcfd1094cc9ebda1ccd281183d04a71"
   },
   "tokyo/new_condo": {
    "files": 43,
@@ -1333,21 +1333,21 @@
   "tokyo/new_house": {
    "files": 50,
    "records": 13348,
-   "sha256": "32ee95b6c6d461f3b7fd60eb4945506ec4a676627cbab8aad8358f75d5d0689a"
+   "sha256": "231fa4e10d1d14c33157f01c3338c2a70ec52abfadd4e6303018982be31cbd39"
   },
   "tokyo/pages": {
    "files": 244,
-   "sha256": "69f7c81953dc0bbbde72c2e38a1f78709e18e5fa00b7a399b81d5215ea605b71"
+   "sha256": "ddc246f0d5ef099de6d5e7c5715e9935406541849a49e9374a7d67170f4e5625"
   },
   "tokyo/used_condo": {
    "files": 49,
    "records": 39655,
-   "sha256": "14c9975f18f19aec8548bb136c2f1cd901d1edc19518cdabf19f0b21a86ba6e0"
+   "sha256": "b8228312702a2eb60ee5edcc3effef13998d669ed1601b4a365fc6a68f1a7923"
   },
   "tokyo/used_house": {
    "files": 50,
    "records": 9237,
-   "sha256": "e0a20fbdbcf5eb0d0414d7b76b1d2c5793eb89566aeacf364e73911333e51543"
+   "sha256": "a4ecc5deed8858cd4fd02a3739fec400f9a72b8f985a5826bed74f2494aade8c"
   },
   "tottori/areas.json": {
    "files": 1,
@@ -1543,7 +1543,7 @@
    "sha256": "a312493e2be1974e951ed84dcefc0edc57b95823ad8b7d4f43b89db3e5cb3822"
   }
  },
- "sha256": "8140beb4e6b79a300d52a9136d3ec2caf056189d6383ea18c039e6e359fc4d99",
- "size": 282494247,
+ "sha256": "3ce714f7e09a5a74984986b7dc8c25001dd32289c67b761b9f0a6868564d795c",
+ "size": 282648620,
  "tag": "suumo-data"
 }
